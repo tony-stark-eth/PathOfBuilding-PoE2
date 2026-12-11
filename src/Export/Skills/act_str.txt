@@ -510,7 +510,7 @@ statMap = {
 
 #skill InfernalCryCorpseExplosionPlayer
 #set InfernalCryCorpseExplosionPlayer
-#flags area hit
+#flags attack area hit
 #mods
 #skillEnd
 
