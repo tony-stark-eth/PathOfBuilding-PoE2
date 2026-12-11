@@ -120,6 +120,9 @@ for _, name in ipairs(itemTypes) do
 	local baseReqLevel = 0
 	local includeBaseImplicits = true
 	local uniqueReqLevel = 0
+	-- The lines of the last unique written are held back one step: a unique that is left out takes its
+	-- delimiters with it, so the held lines are mended (the "[[" that opens the next unique) to keep the file valid Lua.
+	local held
 	for line in io.lines("Uniques/"..name..".lua") do
 		local specName, specVal = line:match("^([%a ]+): (.+)$")
 		if line:match("]],") then -- start new unique
@@ -133,6 +136,28 @@ for _, name in ipairs(itemTypes) do
 					end
 				end
 				ConPrintf("Unique left out of %s.lua, base type unknown: %s", name, uniqueName)
+				if not held then
+					-- The first unique of the file: keep the file's own start up to the "[[" that opens it
+					held = { }
+					for _, headerLine in ipairs(lines) do
+						table.insert(held, headerLine)
+						if headerLine == "[[" then
+							break
+						end
+					end
+				end
+				local lastHeld = held[#held] or ""
+				local opensNext = line:match("%[%[$") ~= nil
+				local openedByHeld = lastHeld:match("%[%[$") ~= nil
+				if openedByHeld and not opensNext then
+					if lastHeld == "[[" then
+						table.remove(held)
+					else
+						held[#held] = lastHeld:gsub("%[%[$", "")
+					end
+				elseif not openedByHeld and opensNext then
+					held[#held] = lastHeld.."[["
+				end
 			else
 				if uniqueReqLevel > baseReqLevel then
 					table.insert(lines, "Requires Level "..uniqueReqLevel)
@@ -170,7 +195,10 @@ for _, name in ipairs(itemTypes) do
 					table.insert(lines, line)
 				end
 				table.insert(lines, line)
-				writeLines(out, lines)
+				if held then
+					writeLines(out, held)
+				end
+				held = lines
 			end
 			lines = { }
 			implicitLines = { }
@@ -323,6 +351,9 @@ for _, name in ipairs(itemTypes) do
 				table.insert(lines, line)
 			end
 		end
+	end
+	if held then
+		writeLines(out, held)
 	end
 	writeLines(out, lines)
 	out:close()
