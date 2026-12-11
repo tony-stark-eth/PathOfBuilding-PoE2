@@ -623,6 +623,51 @@ SkillType = {
 	SupportedByAbidingHex = 288,
 	SupportedByFrenziedRiposte = 289,
 	SupportedByCreepingChill = 290,
+	-- Added in 1.0.0
+	AffectedByMinionDuration = 291,
+	AppliesCoating = 292,
+	AppliesDecay = 293,
+	AppliesParried = 294,
+	AppliesWindBlades = 295,
+	Bone = 296,
+	BuriedBlade = 297,
+	CanGainGlory = 298,
+	CannotHaveCooldown = 299,
+	CannotHaveUsageCondition = 300,
+	ChannelSkillCanRequeue = 301,
+	ConsumesCoating = 302,
+	ConsumesInfusion = 303,
+	CreatesBuriedBlades = 304,
+	CreatesGasCloud = 305,
+	CreatesPackCompanion = 306,
+	CreatesSandDisk = 307,
+	CreatesShades = 308,
+	DoesNotBreakStealth = 309,
+	EntersReadiedStance = 310,
+	Fragment = 311,
+	GrantsStealth = 312,
+	IceFragment = 313,
+	IsTempestBell = 314,
+	KillingBlowsSliceEnemies = 315,
+	Merging = 316,
+	NotUsedByDuplicants = 317,
+	OnlyGrantedFromOffhand = 318,
+	OverchannelSkill = 319,
+	ReadiedSkill = 320,
+	ReadiedStance = 321,
+	RequiresBothHands = 322,
+	RequiresReadiedStance = 323,
+	SupportedByArmourImplosion = 324,
+	SupportedByBrutusBrain = 325,
+	SupportedByDarkInvocation = 326,
+	SupportedByDeadRinger = 327,
+	SupportedByDemonMagus = 328,
+	SupportedByMeginordLineage = 329,
+	SupportedBySoleraisSpite = 330,
+	ThrowsTrap = 331,
+	TicksCooldownInStealth = 332,
+	TriggeredByTrap = 333,
+	UsedByDemonShade = 334,
 }
 
 -- build reverse lookup
@@ -630,6 +675,12 @@ SkillTypeName = {}
 for k, v in pairs(SkillType) do
   SkillTypeName[v] = k
 end
+
+-- Types 1.0.0 renamed: the new name stands for the same type
+SkillType.Hit = SkillType.Damage
+SkillType.ShieldSkill = SkillType.RequiresShield
+SkillType.Strike = SkillType.MeleeSingleTarget
+SkillType.TriggersOtherSkill = SkillType.Triggers
 
 GlobalCache = {
 	cachedData = { MAIN = {}, CALCS = {}, CALCULATOR = {}, CACHE = {}, },
