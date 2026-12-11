@@ -96,18 +96,6 @@ Variant: Current
 {variant:1}+(5-15)% to Lightning Resistance
 {variant:2}+(15-25)% to Lightning Resistance
 Gain 0% to 40% increased Movement Speed at random when Hit, until Hit again
-]],[[
-Thunderstep
-Steeltoe Boots
-Source: No longer obtainable
-Variant: Pre 0.1.1
-Variant: Current
-{variant:1}(10-15)% increased Movement Speed
-{variant:2}(15-25)% increased Movement Speed
-(80-100)% increased Evasion Rating
-+(3-5)% to Maximum Lightning Resistance
-{variant:1}+(25-35)% to Lightning Resistance
-{variant:2}+(30-50)% to Lightning Resistance
 ]],
 -- Boots: Energy Shield
 [[

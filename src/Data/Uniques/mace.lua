@@ -6,8 +6,9 @@ return {
 Brutus' Lead Sprinkler
 Morning Star
 League: Runes of Aldur
-Implicits: 1
+Implicits: 2
 Grants Skill: Level (1-20) Molten Shower
+(15-20)% chance to Sunder Fully Broken Armour on hit
 Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength
 (80-120)% increased Physical Damage
 (5-10)% increased Attack Speed
@@ -69,6 +70,8 @@ Grants Skill: Level (1-20) Thundergod's Wrath
 Nebuloch
 Brigand Mace
 League: Dawn of the Hunt
+Implicits: 1
+Breaks (15-25) Armour on Hit
 Adds (39-48) to (69-79) Physical Damage
 +(20-30)% to Critical Damage Bonus
 Adds (25-36) to (44-55) Chaos damage
@@ -117,6 +120,8 @@ Seeing Stars
 Variant: Pre 0.1.1
 Variant: Pre 0.4.0
 Variant: Current
+Implicits: 1
+(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock
 {variant:1}Adds (9-12) to (18-22) Cold Damage
 {variant:2}Adds (12-16) to (22-25) Cold Damage
 {variant:3}Adds (24-31) to (36-46) Cold Damage
@@ -131,6 +136,8 @@ Spiked Club
 Variant: Pre 0.1.1
 Variant: Pre 0.2.0
 Variant: Current
+Implicits: 1
+25% increased Melee Strike Range with this weapon
 {variant:1}Adds (10-12) to (18-35) Physical Damage
 {variant:2,3}Adds (13-15) to (22-25) Physical Damage
 (20-30)% increased Attack Speed

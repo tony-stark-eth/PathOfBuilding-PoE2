@@ -10,7 +10,7 @@ Variant: 0.3.0
 Variant: 0.5.0
 Variant: Current
 Implicits: 1
-+50% Surpassing chance to fire an additional Arrow
+Bow Attacks have +50% Surpassing chance to fire an additional Projectile
 {variant:1}+(50-70)% to Critical Damage Bonus
 {variant:2}+(30-40)% to Critical Damage Bonus
 {variant:3,4}+(20-25)% to Critical Damage Bonus
@@ -35,7 +35,7 @@ Artillery Bow
 League: Rise of the Abyssal
 Implicits: 2
 Grants Skill: Level (1-20) Phantasmal Arrow
-50% reduced Projectile Range
+Bow Rain Skills fire 50% increased number of Projectiles
 Adds (76-98) to (126-193) Fire Damage
 (200-300)% increased Flammability Magnitude
 (75-100)% increased Ignite Magnitude
@@ -47,7 +47,7 @@ Ironbound
 Warden Bow
 League: Runes of Aldur
 Implicits: 1
-(25-35)% chance to Chain an additional time
+Projectile Attacks have (25-35)% chance to Chain
 +(100-150) to Armour
 (5-10)% increased Attack Speed
 +12% to Block chance
@@ -71,6 +71,8 @@ Heavy Bow
 League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current
+Implicits: 1
+Mark Skills have +1 to Limit
 (150-240)% increased Physical Damage
 +(300-500) to Accuracy Rating
 10% increased Attack Speed

@@ -8,7 +8,7 @@ Dyad Crossbow
 League: Rise of the Abyssal
 Implicits: 2
 Grants Skill: Level (1-20) Gemini Surge
-Loads an additional bolt
+Rain Skills fire an additional Projectile
 Adds (14-21) to (25-37) Physical Damage
 +5% to Critical Hit Chance
 (15-25)% increased Reload speed
@@ -18,8 +18,9 @@ gain (2-6) Cold Surges or (2-6) Fire Surges
 The Last Lament
 Desolate Crossbow
 League: Dawn of the Hunt
-Implicits: 1
+Implicits: 2
 Grants Skill: Level (1-20) Compose Requiem
+(15-25)% increased Cooldown Recovery Rate
 (250-300)% increased Physical Damage
 (10-20)% increased Attack Speed
 (40-60)% reduced Reload speed
@@ -52,7 +53,8 @@ expend Ammunition if you've Reloaded Recently
 Redemption
 Trarthan Cannon
 League: Runes of Aldur
-Implicits: 1
+Implicits: 2
+(25-35)% increased Cooldown Recovery Rate for Grenade Skills
 Cannot load or fire Ammunition
 (300-400)% increased Physical Damage
 Hits with this Weapon have no Critical Damage Bonus

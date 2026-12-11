@@ -50,7 +50,7 @@ Penetrating Quiver
 Source: Drops from unique{Atziri's Vault} in normal{Vaal Temple}
 League: Fate of the Vaal
 Implicits: 1
-100% chance to Pierce an Enemy
++100% Surpassing chance to Pierce a target
 +(60-90) to maximum Life
 (8-12)% increased Attack Speed
 Gain Deflection Rating equal to (24-32)% of Evasion Rating
@@ -76,7 +76,7 @@ Toxic Quiver
 League: Dawn of the Hunt
 Implicits: 2
 Grants Skill: Level (1-20) Bursting Fen Toad
-(20-30)% chance to Poison on Hit with Attacks
+(15-25)% increased Magnitude of Poison you inflict
 Adds (6-10) to (13-17) Physical Damage to Attacks
 Gain (10-15) Mana per enemy killed
 (10-20)% increased Poison Duration

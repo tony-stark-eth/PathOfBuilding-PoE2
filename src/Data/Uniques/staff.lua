@@ -57,7 +57,7 @@ The Raven's Flock
 Perching Staff
 League: Runes of Aldur
 Implicits: 1
-Grants Skill: Level (1-20) Spiraling Conspiracy
+Grants Skill: Level (1-20) Spiralling Conspiracy
 (8-16)% increased Cast Speed
 +(20-30) to Intelligence
 Minions deal (80-120)% increased Damage
@@ -133,14 +133,6 @@ Variant: Current
 Inflicts Bleeding on Hit
 (4-5) to (8-10) Physical Thorns damage
 ]],[[
-Collapsing Horizon
-Wyrm Quarterstaff
-Source: Drops from unique{Kosis, The Revelation}
-+(3-6)% to Critical Hit Chance
-+(2-4) to Level of all Elemental Skills
-100% increased Elemental Damage
-Trigger skills refund half of Energy spent
-]],[[
 Duality
 Warding Quarterstaff
 League: Runes of Aldur
@@ -156,6 +148,8 @@ Matsya
 Crescent Quarterstaff
 Variant: Pre 0.1.1
 Variant: Current
+Implicits: 1
+Freeze you inflict can be Consumed +1 times before being removed
 {variant:2}Adds (6-9) to (10-15) Cold Damage
 {variant:2}Adds 1 to (19-29) Lightning Damage
 +(3-5)% to Critical Hit Chance

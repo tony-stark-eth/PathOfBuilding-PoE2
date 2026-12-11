@@ -73,7 +73,7 @@ Variant: Shield
 Sockets: S S
 Implicits: 2
 Has (1-3) Charm Slot
-Flasks gain 0.17 charges per Second
+Flasks gain (0.25-0.33) charges per Second
 (50-100)% increased effect of Socketed Augment Items
 {variant:2}This item gains bonuses from Socketed Items as though it was a Body Armour
 {variant:4}This item gains bonuses from Socketed Items as though it was Boots
@@ -110,8 +110,8 @@ Maximum Physical Damage Reduction is 50%
 Headhunter
 Heavy Belt
 Implicits: 2
-(20-30)% increased Stun Threshold
 Has (1-3) Charm Slot
+(20-30)% increased Stun Threshold
 +(40-60) to maximum Life
 +(10-20) to Strength
 +(10-20) to Dexterity
@@ -154,8 +154,8 @@ Linen Belt
 Variant: Pre 0.1.1
 Variant: Current
 Implicits: 2
-(20-30)% increased Mana Recovery from Flasks
 Has (1-3) Charm Slot
+(30-40)% increased Mana Recovery from Flasks
 50% reduced Flask Life Recovery rate
 50% reduced Flask Mana Recovery rate
 {variant:1}Life Flasks gain (0-0.25) charges per Second
@@ -210,8 +210,8 @@ All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy y
 Meginord's Girdle
 Rawhide Belt
 Implicits: 2
-(20-30)% increased Life Recovery from Flasks
 Has (1-3) Charm Slot
+(30-40)% increased Life Recovery from Flasks
 +(40-50) to Strength
 +(30-45)% to Cold Resistance
 50% increased Flask Charges used
@@ -220,8 +220,8 @@ Has (1-3) Charm Slot
 Midnight Braid
 Rawhide Belt
 Implicits: 2
-(20-30)% increased Life Recovery from Flasks
 Has (1-3) Charm Slot
+(30-40)% increased Life Recovery from Flasks
 +(30-50) to maximum Mana
 +(10-15)% to all Elemental Resistances
 50% of Damage taken Recouped as Mana
@@ -240,7 +240,7 @@ Shavronne's Satchel
 Fine Belt
 Implicits: 2
 Has (1-3) Charm Slot
-Flasks gain 0.17 charges per Second
+Flasks gain (0.25-0.33) charges per Second
 (20-30)% reduced Flask Life Recovery rate
 +(20-30) to Intelligence
 (20-30)% increased Flask Charges gained
@@ -261,8 +261,8 @@ Linen Belt
 League: Rise of the Abyssal
 Requires Level 24
 Implicits: 2
-(20-30)% increased Mana Recovery from Flasks
 Has (1-3) Charm Slot
+(30-40)% increased Mana Recovery from Flasks
 (30-40)% reduced Flask Effect Duration
 +(20-30) to Intelligence
 Minions have (20-30)% increased maximum Life
@@ -274,8 +274,8 @@ Waistgate
 Heavy Belt
 League: Dawn of the Hunt
 Implicits: 2
-(20-30)% increased Stun Threshold
 Has (1-3) Charm Slot
+(20-30)% increased Stun Threshold
 +(50-80) to maximum Life
 +(50-80) to maximum Mana
 (20-30)% increased Flask Life Recovery rate
@@ -290,8 +290,8 @@ Variant: Current
 Source: Drops from unique{Trialmaster} in normal{The Trial of Chaos}
 Requires Level 56
 Implicits: 2
-(20-30)% increased Stun Threshold
 Has (1-3) Charm Slot
+(20-30)% increased Stun Threshold
 {variant:3}(25-50)% increased Corrupted Charms effect duration
 50% of Charges consumed by used Charms are granted to your Life Flasks
 {variant:3}50% of Charges consumed by used Life Flasks are granted to your Charms

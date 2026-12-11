@@ -6,8 +6,6 @@ return {
 Chernobog's Pillar
 Blacksteel Tower Shield
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Raise Shield
 (100-150)% increased Armour
 Gain 1% of damage as Fire damage per 1% Chance to Block
 +(30-40)% to Fire Resistance
@@ -18,8 +16,6 @@ Dionadair
 Splintered Tower Shield
 Variant: Pre 0.1.1
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 (60-80)% increased Armour
 +(10-15) to Strength
 {variant:2}(3-5) Life Regeneration per second
@@ -32,8 +28,6 @@ Braced Tower Shield
 Variant: Pre 0.1.1
 Variant: Pre 0.3.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1,2}80% increased Block chance
 {variant:3}(80-100)% increased Block chance
 (100-150)% increased Armour
@@ -47,8 +41,6 @@ Rampart Tower Shield
 Variant: Pre 0.1.1
 Variant: Pre 0.3.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1,2}(30-40)% increased Block chance
 {variant:3}(10-15)% increased Block chance
 (60-100)% increased Armour
@@ -59,8 +51,6 @@ Accuracy Rating is Doubled
 Nightfall
 Fortress Tower Shield
 League: Runes of Aldur
-Implicits: 1
-Grants Skill: Raise Shield
 +150 Strength Requirement
 (10-20)% increased Block chance
 (350-450)% increased Armour
@@ -73,8 +63,6 @@ Heraldric Tower Shield
 Variant: Pre 0.3.0
 Variant: Current
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1}(20-30)% increased Block chance
 {variant:2}(20-30)% increased Block chance
 (80-120)% increased Armour
@@ -87,8 +75,6 @@ The Surrender
 {variant:2}Vaal Tower Shield
 Variant: Pre 0.4.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 (40-60)% increased Block chance
 (150-200)% increased Armour
 +(150-200) to Stun Threshold
@@ -102,8 +88,7 @@ Variant: Pre 0.5.0
 Variant: Current
 Source: Drops from unique{Olroth, Origin of the Fall}
 Requires Level 60
-Implicits: 2
-Grants Skill: Raise Shield
+Implicits: 1
 Grants Skill: Level (1-20) Cast on Block
 {variant:4}+(50-100) to maximum Runic Ward
 {variant:1}(100-150)% increased Armour
@@ -117,8 +102,6 @@ Chance to Block Damage is Lucky
 The Wailing Wall
 Effigial Tower Shield
 Source: No longer obtainable
-Implicits: 1
-Grants Skill: Raise Shield
 10% reduced Movement Speed
 (100-150)% increased Armour
 +(100-150) to Stun Threshold
@@ -127,8 +110,6 @@ Cannot use Shield Skills
 Window to Paradise
 Barricade Tower Shield
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Raise Shield
 (60-120)% increased Armour
 +(60-100) to maximum Mana
 +(10-15)% to all Elemental Resistances
@@ -139,8 +120,6 @@ Wulfsbane
 Painted Tower Shield
 Version: Pre 0.3.0
 Version: Current
-Implicits: 1
-Grants Skill: Raise Shield
 +(40-60) to maximum Life
 +(10-15) to Strength
 +(60-80) to Stun Threshold
@@ -154,8 +133,6 @@ Iron Buckler
 Variant: Pre 0.3.0
 Variant: Current
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 {variant:1}(20-30)% increased Block chance
 {variant:2}(10-15)% increased Block chance
 +(13-17)% to Chaos Resistance
@@ -165,8 +142,6 @@ Inflict Corrupted Blood equal to 200% of your maximum Life when you Block
 Calgyra's Arc
 Ornate Buckler
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 (60-100)% increased Evasion Rating
 +(60-100) to maximum Mana
 +(10-20) to Intelligence
@@ -178,8 +153,6 @@ Leather Buckler
 Variant: Pre 0.3.0
 Variant: Current
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 {variant:1}(30-50)% increased Block chance
 {variant:2}(20-30)% increased Block chance
 +(20-30) to Evasion Rating
@@ -189,8 +162,6 @@ You take 50% of damage from Blocked Hits
 Kaltenhalt
 Ridged Buckler
 League: Rise of the Abyssal
-Implicits: 1
-Grants Skill: Parry
 (80-120)% increased Evasion Rating
 +5% to Maximum Cold Resistance
 +40% to Cold Resistance
@@ -201,8 +172,6 @@ Modifiers to Stun Buildup apply to Freeze Buildup instead for Parry
 Nocturne
 Wooden Buckler
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 +(60-80) to maximum Mana
 +(10-15)% to all Elemental Resistances
 20% increased Accuracy Rating
@@ -212,8 +181,6 @@ Parried enemies take more Spell Damage instead of more Attack Damage
 Rondel de Ezo
 Plated Buckler
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 (50-150)% increased Evasion Rating
 +(10-20) to Dexterity
 5 Life Regeneration per second
@@ -223,8 +190,6 @@ Curse Enemies with Enfeeble on Block
 Silverthorne
 Spiked Buckler
 League: Dawn of the Hunt
-Implicits: 1
-Grants Skill: Parry
 (60-100)% increased Evasion Rating
 +(10-15)% to all Elemental Resistances
 Parrying applies 10 Stacks of Critical Weakness
@@ -248,8 +213,6 @@ Variant: Level: 1 Cold, 2 Fire, 3 Lightning
 Variant: Level: 3 Cold, 2 Fire, 1 Lightning
 Variant: Level: 1 Cold, 3 Fire, 2 Lightning
 Variant: Level: 2 Cold, 3 Fire, 1 Lightning
-Implicits: 1
-Grants Skill: Parry
 (100-300)% increased Evasion Rating
 {variant:7}+1 to Level of all Fire Skills
 {variant:8}+1 to Level of all Fire Skills
@@ -296,8 +259,6 @@ Arvil's Wheel
 Hardwood Targe
 Variant: Pre 0.1.1
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1}(40-60)% increased Block chance
 (60-100)% increased Armour and Evasion
 {variant:2}+(40-60) to maximum Life
@@ -309,8 +270,6 @@ Lose 1% of maximum Mana on Kill
 Eyes of the Runefather
 Venerable Defender
 League: Runes of Aldur
-Implicits: 1
-Grants Skill: Raise Shield
 (300-400)% increased Armour and Evasion
 +(40-50)% to Cold Resistance
 Off-hand Hits inflict Runefather's Challenge
@@ -321,8 +280,6 @@ Feathered Fortress
 Crescent Targe
 Variant: Pre 0.1.1
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1}+(10-20) to Strength
 {variant:2}+(20-30) to Strength
 {variant:1}+(10-20) to Dexterity
@@ -338,8 +295,6 @@ Pelage Targe
 Source: No longer obtainable
 Variant: Pre 0.3.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1}(30-50)% increased Block chance
 {variant:2}(20-25)% increased Block chance
 (60-80)% increased Armour and Evasion
@@ -353,8 +308,6 @@ Blazon Crest Shield
 Variant: Pre 0.1.1
 Variant: Pre 0.3.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1,2}(30-40)% increased Block chance
 {variant:3}(15-20)% increased Block chance
 (30-50)% increased Armour and Energy Shield
@@ -364,8 +317,6 @@ Damage Blocked is Recouped as Mana
 ]],[[
 Crest of Ardura
 Jingling Crest Shield
-Implicits: 1
-Grants Skill: Raise Shield
 (60-100)% increased Armour and Energy Shield
 +(10-20) to Intelligence
 (30-50)% increased Mana Regeneration Rate
@@ -378,8 +329,6 @@ Variant: Pre 0.4.0
 Variant: Current
 Source: Drops from unique{Trialmaster} in normal{The Trial of Chaos}
 Requires Level 48
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1}(333-666)% increased effect of Socketed Soul Cores
 {variant:2}100% increased effect of Socketed Soul Cores
 {variant:3}(66-333)% increased effect of Socketed Soul Cores
@@ -391,8 +340,6 @@ Variant: Pre 0.2.0
 Variant: Pre 0.3.0
 Variant: Current
 Sigil Crest Shield
-Implicits: 1
-Grants Skill: Raise Shield
 {variant:1,2}(40-60)% increased Block chance
 {variant:3}(20-30)% increased Block chance
 (80-120)% increased Armour and Energy Shield
@@ -406,8 +353,6 @@ League: Dawn of the Hunt
 Variant: Pre 0.2.1
 Variant: Pre 0.4.0
 Variant: Current
-Implicits: 1
-Grants Skill: Raise Shield
 (150-200)% increased Armour and Energy Shield
 {variant:3}+50 to Spirit
 +(20-30) to Dexterity
@@ -418,8 +363,6 @@ Grants Skill: Raise Shield
 ]],[[
 Rise of the Phoenix
 Omen Crest Shield
-Implicits: 1
-Grants Skill: Raise Shield
 +5% to Maximum Fire Resistance
 +(20-25)% to Fire Resistance
 +25% to Fire Resistance while on Low Life
@@ -428,8 +371,6 @@ Regenerate 3% of maximum Life per second while on Low Life
 ]],[[
 Saffell's Frame
 Emblem Crest Shield
-Implicits: 1
-Grants Skill: Raise Shield
 +(15-25)% to Fire Resistance
 +(15-25)% to Cold Resistance
 +(15-25)% to Lightning Resistance

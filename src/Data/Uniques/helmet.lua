@@ -75,15 +75,6 @@ Variant: Current
 +(20-30) to Dexterity
 Gain 1 Rage on Melee Hit
 Every Rage also grants 1% increased Stun Threshold
-]],
--- Helmet: Evasion
-[[
-Alpha's Howl
-Armoured Cap
-(80-100)% increased Evasion Rating
-+60 to Spirit
-+(50-75)% to Cold Resistance
-Presence Radius is doubled
 ]],[[
 The Black Insignia
 Corsair Cap

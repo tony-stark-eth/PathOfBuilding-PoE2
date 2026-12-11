@@ -70,6 +70,8 @@ Variant: Pre 0.1.1
 Variant: Pre 0.4.0
 Variant: Pre 0.5.0
 Variant: Current
+Implicits: 1
+Grants (10-15)% of this item's Armour to Allies in your Presence
 {variant:1}(300-400)% increased Armour
 {variant:2}(400-500)% increased Armour
 {variant:3}(700-800)% increased Armour
@@ -93,7 +95,7 @@ Geofri's Sanctuary
 Revered Vestments
 League: Runes of Aldur
 Implicits: 1
-+1% to all Maximum Elemental Resistances
+Immune to Curses
 (150-200)% increased Armour
 +(10-20)% to all Elemental Resistances
 Your maximum Energy Shield is equal to (200-300)% of your Strength
@@ -128,7 +130,7 @@ Conqueror Plate
 Variant: Pre 0.2.1
 Variant: Current
 Implicits: 1
-(30-40)% increased Stun Threshold
+Intimidate enemies when they Hit you
 {variant:1}+1000 to maximum Life
 {variant:2}+1500 to maximum Life
 You have no Spirit
@@ -179,8 +181,9 @@ Cannot be Ignited
 The Auspex
 Exquisite Vest
 League: Runes of Aldur
-Implicits: 1
+Implicits: 2
 Grants Skill: Level (1-20) Mist Raven
+Ignore all Movement Penalties from Armour
 (210-240)% increased Evasion Rating
 +(70-120) to maximum Life
 100% increased Attribute Requirements
@@ -225,25 +228,6 @@ Quilted Vest
 +(20-30) to Dexterity
 20% increased Movement Speed when on Full Life
 100% increased Evasion Rating when on Full Life
-]],[[
-Hyrri's Ire
-Armoured Vest
-Variant: Pre 0.4.0
-Variant: Pre 0.5.0
-Variant: Current
-League: Dawn of the Hunt
-Implicits: 1
-(30-40)% increased Elemental Ailment Threshold
-{variant:1}(100-130)% increased Evasion Rating
-{variant:2}(200-250)% increased Evasion Rating
-{variant:3}(100-150)% increased Evasion Rating
-{variant:1}Adds (13-20) to (21-31) Cold damage to Attacks
-{variant:2}Gain (15-25)% of Damage as Extra Cold Damage
-{variant:3}Gain (10-20)% of Damage as Extra Cold Damage
-+(30-40) to Dexterity
-{variant:1}25% increased Chill Duration on Enemies
-{variant:2,3}25% increased Freeze Duration on Enemies
-Evasion Rating is doubled if you have not been Hit Recently
 ]],[[
 Quatl's Molt
 Serpentscale Coat
@@ -296,6 +280,8 @@ Grants Skill: Level (1-20) Sand Blink
 Yriel's Fostering
 Strider Vest
 League: Dawn of the Hunt
+Implicits: 1
+(15-20)% increased Effect of your Mark Skills
 (100-150)% increased Evasion Rating
 +(80-120) to maximum Life
 +(10-30) to Spirit
@@ -328,6 +314,8 @@ Havoc Raiment
 League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current
+Implicits: 1
+Offering Skills have (20-30)% increased Buff effect
 (50-100)% increased Energy Shield
 +(100-150) to maximum Mana
 {variant:1}50% increased Mana Regeneration Rate
@@ -405,7 +393,7 @@ League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current
 Implicits: 1
-(40-50)% increased Mana Regeneration Rate
+(25-35)% increased effect of Arcane Surge on you
 {variant:2}(150-200)% increased Energy Shield
 +(30-50) to Spirit
 +(20-30) to Intelligence
@@ -435,14 +423,6 @@ Variant: Current
 {variant:2}+(20-30) to Intelligence
 +(17-23)% to Chaos Resistance
 Life Recharges
-]],[[
-Vis Mortis
-Plated Raiment
-League: Dawn of the Hunt
-(70-100)% increased Energy Shield
-+(70-100) to maximum Mana
-Minions have 50% reduced maximum Life
-Minions have Unholy Might
 ]],
 -- Body: Armour/Evasion
 [[
@@ -482,7 +462,7 @@ Implicits: 4
 Grants Skill: Level (1-20) Herald of Ash
 Grants Skill: Level (1-20) Herald of Ice
 Grants Skill: Level (1-20) Herald of Thunder
-+(60-80) to maximum Life
+Banner Skills have (12-20)% increased Aura Magnitudes
 +(30-40)% to all Elemental Resistances
 {variant:2}Herald Skills deal (50-100)% increased Damage
 Enemies in your Presence have no Elemental Resistances
@@ -499,6 +479,8 @@ The Fallen Formation
 Lamellar Mail
 Source: No longer obtainable
 League: Dawn of the Hunt
+Implicits: 1
+(15-20)% increased Cooldown Recovery Rate
 (90-125)% increased Armour and Evasion
 +(20-30) to Strength
 +(20-30) to Dexterity
@@ -663,7 +645,7 @@ League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current
 Implicits: 1
-+(20-30) to Spirit
+Temporary Minion Skills have +(1-2) to Limit of Minions summoned
 (80-120)% increased Armour and Energy Shield
 +(20-30) to Strength
 +(20-30) to Intelligence
@@ -689,7 +671,7 @@ The Unleashed
 Revered Vestments
 League: Runes of Aldur
 Implicits: 1
-+1% to all Maximum Elemental Resistances
+Immune to Curses
 (150-250)% increased Armour and Energy Shield
 +(10-20) to Strength and Intelligence
 (15-25)% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half
@@ -731,9 +713,8 @@ Bleeding you inflict is Aggravated
 Cospri's Will
 Assassin Garb
 League: Rise of the Abyssal
-Implicits: 2
+Implicits: 1
 Grants Skill: Level (1-20) Withering Presence
-5% increased Movement Speed
 (150-200)% increased Evasion and Energy Shield
 +(23-29)% to Chaos Resistance
 Curses you inflict have infinite Duration

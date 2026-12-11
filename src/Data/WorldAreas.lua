@@ -1747,6 +1747,7 @@ worldAreas["G1_13_1"] = {
 		"Decrepit Mercenary",
 		"Iron Guard",
 		"Iron Thaumaturgist",
+		"Mangy Dog",
 		"Pack Werewolf",
 		"Risen Farmhand",
 		"Rotting Crow",
@@ -2014,7 +2015,11 @@ worldAreas["G2_5_1"] = {
 	isMap = false,
 	isHideout = false,
 	monsterVarieties = {
+		"Cinder Spider",
 		"Gilded Cobra",
+		"Lost Men Brute",
+		"Lost Men Necromancer",
+		"Lost Men Zealot",
 		"Ribrattle",
 		"Skullslinger",
 		"Spinesnatcher",
@@ -2034,6 +2039,10 @@ worldAreas["G2_5_2"] = {
 		"Drudge Osseodon",
 		"Gilded Cobra",
 		"Hyena Demon",
+		"Lost Men Brute",
+		"Lost Men Necromancer",
+		"Lost Men Subjugator",
+		"Lost Men Zealot",
 		"Ribrattle",
 		"Skullslinger",
 		"Spinesnatcher",
@@ -2098,6 +2107,7 @@ worldAreas["G2_8"] = {
 	isHideout = false,
 	monsterVarieties = {
 		"Black Strider",
+		"Cinder Spider",
 		"Maraketh Undead",
 		"Porcupine Goliath",
 		"Rasp Scavenger",
@@ -3442,6 +3452,7 @@ worldAreas["G5_2"] = {
 	isMap = false,
 	isHideout = false,
 	monsterVarieties = {
+		"Mangy Dog",
 	},
 	bossVarieties = {
 		"Ursea, Matron of the Slumborn",
@@ -3620,6 +3631,7 @@ worldAreas["G5_12"] = {
 	isHideout = false,
 	monsterVarieties = {
 		"Black Strider",
+		"Cinder Spider",
 		"Mantis Rat",
 		"Tombshrieker",
 		"Winged Horror",
@@ -4064,6 +4076,7 @@ worldAreas["MapPenitentiary"] = {
 	isHideout = false,
 	monsterVarieties = {
 		"Gilded Cobra",
+		"Lost Men Zealot",
 	},
 	bossVarieties = {
 		"Incarnation of Death",
@@ -5439,6 +5452,8 @@ worldAreas["MapWaywardIsle"] = {
 	isHideout = false,
 	monsterVarieties = {
 		"Gilded Cobra",
+		"Lost Men Necromancer",
+		"Lost Men Zealot",
 		"Ribrattle",
 		"Skullslinger",
 		"Spinesnatcher",
@@ -5788,6 +5803,7 @@ worldAreas["MapRiverhold"] = {
 	isMap = true,
 	isHideout = false,
 	monsterVarieties = {
+		"Mangy Dog",
 		"Rabid Dog",
 	},
 	bossVarieties = {
@@ -7529,6 +7545,9 @@ worldAreas["Abyss_Intro"] = {
 		"Lightless Moray",
 		"Lightless Serpent",
 		"Lightless Vengewing",
+		"Lost Men Brute",
+		"Lost Men Subjugator",
+		"Lost Men Zealot",
 		"Strider of the Pit",
 	},
 }
@@ -8593,6 +8612,9 @@ worldAreas["Conquerors_LostMen_Ritual"] = {
 	isHideout = false,
 	monsterVarieties = {
 		"Gilded Cobra",
+		"Lost Men Brute",
+		"Lost Men Necromancer",
+		"Lost Men Zealot",
 		"Ribrattle",
 		"Skullslinger",
 		"Spinesnatcher",

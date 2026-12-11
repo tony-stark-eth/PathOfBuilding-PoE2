@@ -7,9 +7,10 @@ Atziri's Contempt
 Pronged Spear
 Source: Drops from unique{Atziri's Vault} in normal{Vaal Temple}
 League: Fate of the Vaal
-Implicits: 2
+Implicits: 3
 Grants Skill: Spear Throw
 Grants Skill: Level (1-20) Shattering Spite
+Final Strikes can be performed twice in succession
 (100-120)% increased Physical Damage
 Adds (83-97) to (123-153) Fire Damage
 Adds 1 to (193-207) Lightning Damage
@@ -59,7 +60,7 @@ Barbed Spear
 League: Dawn of the Hunt
 Implicits: 2
 Grants Skill: Spear Throw
-Bleeding you inflict deals Damage (10-20)% faster
+Bleeding you inflict deals damage (10-20)% faster
 Adds (14-26) to (27-32) Physical Damage
 Adds (33-41) to (47-53) Fire Damage
 (15-25)% chance to inflict Bleeding on Hit
@@ -95,9 +96,10 @@ Helix Spear
 League: Dawn of the Hunt
 Variant: Pre 0.2.1
 Variant: Current
-Implicits: 2
+Implicits: 3
 Grants Skill: Spear Throw
 Grants Skill: Level (1-20) Chaotic Surge
+Physical Damage with Hits is Lucky
 (15-20)% increased Attack Speed
 {variant:1}Leeches (0.06-0.1)% of Physical Damage as Life
 {variant:2}Leeches (10-20)% of Physical Damage as Life
@@ -111,8 +113,9 @@ Forked Spear
 Variant: Pre 0.3.0
 Variant: Current
 League: Dawn of the Hunt
-Implicits: 1
+Implicits: 2
 Grants Skill: Spear Throw
+Final Strikes can be performed twice in succession
 Adds (14-18) to (30-36) Physical Damage
 {variant:1}+(10-20)% to Critical Hit Chance
 {variant:2}+(4-6)% to Critical Hit Chance
