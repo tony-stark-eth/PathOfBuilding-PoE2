@@ -108,4 +108,13 @@ UniqueMeleeSplash1
 UniqueLocalKnockback1
 UniqueCannotBeThrown1
 ]],
+[[
+Riptide
+Seaglass Spear
+UniqueLocalAddedColdDamage10
+UniqueDamageAsExtraColdAgainstFrozenEnemies1
+UniqueLocalCriticalStrikeChance14
+UniqueDexterity35
+UniqueFreezeBuildupAgainstParriedEnemies1
+]],
 }

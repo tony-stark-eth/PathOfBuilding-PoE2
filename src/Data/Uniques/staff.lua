@@ -238,4 +238,28 @@ Grants Skill: Level (1-20) Feast of Flesh
 {variant:12}{desecrated}You have Unholy Might
 {variant:10}{desecrated}(40-50)% increased Pin Buildup
 ]],
+[[
+The Watcher in the Dark
+Rotwood Oar
+Implicits: 2
+Grants Skill: Level (1-20) Abyssal Pact
+Grants Skill: Level (1-20) Lightless Stalker
++(1-2) to Level of all Minion Skills
+(10-20)% reduced Cast Speed
+Minions explode on death, dealing (8-12)% of their maximum
+life as Physical Damage to enemies within 2 metres
+]],
+[[
+Ako's Answer
+Barrier Quarterstaff
+Implicits: 1
++(12-18)% to Block chance
+(125-150)% increased Physical Damage
++(1-2) to Level of all Melee Skills
+50% increased Stun Buildup
+Strike skills which create Bells are Ancestrally Boosted
+Skills which create Bells have +2 to Limit
+Bells you create are Immune to Elemental Ailments
+Hits with this weapon do not count towards the number of Hits Bells take to destroy
+]],
 }

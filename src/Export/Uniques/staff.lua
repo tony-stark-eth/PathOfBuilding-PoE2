@@ -209,4 +209,23 @@ UniqueDesecratedModEffect1
 {variant:11}UniqueKulemakChaosDamageAndExplosion_1
 {variant:12}UniqueKulemakUnholyMightAndMagnitude_1
 ]],
+[[
+The Watcher in the Dark
+Rotwood Oar
+UniqueLightlessStalker1
+UniqueGlobalMinionSpellSkillGemLevel4
+UniqueMinionsExplodeAsPercentPhysicalOnDeath1
+UniqueIncreasedCastSpeed18
+]],
+[[
+Ako's Answer
+Barrier Quarterstaff
+UniqueLocalIncreasedPhysicalDamagePercent28
+UniqueGlobalMeleeGemLevel1
+UniqueStunDamageIncrease3
+UniqueBellSkillsAreAncestrallyBoosted1
+UniqueBellSkillLimit1
+UniqueBellsAreImmuneToElementalAilments1
+UniqueHitsWithThisWeaponDoNotDecreaseBellCount1
+]],
 }

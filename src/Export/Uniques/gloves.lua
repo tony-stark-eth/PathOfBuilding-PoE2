@@ -397,4 +397,26 @@ UniqueImmobiliseThreshold1
 {variant:2}UniqueImmobiliseDamageTaken1
 {variant:3}UniqueImmobiliseIncreasedDamageTaken1
 ]],
+[[
+Pledge of Absolution
+Burnished Gauntlets
+UniqueLocalIncreasedArmourAndEvasion14
+UniqueIncreasedAttackSpeed4
+UniqueGainDeflectionFromMissingArmour1
+UniqueArmourBreakDuration1
+UniqueBreakOwnArmourFromPhysicalDamageDealt1
+UniqueDivineStrikesWhileArmourFullyBroken1
+UniqueHitsAgainstYouBreakArmourFromPhysicalDamage1
+]],
+[[
+The Master's Reach
+Tethering Bands
+UniqueAbyssalLivingBomb1
+UniqueLocalIncreasedArmourAndEnergyShield30
+UniqueIncreasedLife62
+UniqueIntelligence43
+UniqueRevealWeakness1
+UniqueSoulEaterOpenWeakness1
+UniqueRecoupLifeOpenWeakness1
+]],
 }

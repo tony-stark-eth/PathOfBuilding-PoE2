@@ -114,4 +114,14 @@ Widowhail
 Crude Bow
 UniqueQuiverModifierEffect1
 ]],
+[[
+Windripper
+Double Limb Bow
+UniquePerfectSquallSkill1
+UniqueLocalHitsInfinitePenLightningRes1
+UniqueLocalHitsInfinitePenColdRes1
+UniqueAilmentMagnitude1
+UniqueLocalIncreasedPhysicalDamagePercent29
+UniqueIncreasedAttackSpeed17
+]],
 }

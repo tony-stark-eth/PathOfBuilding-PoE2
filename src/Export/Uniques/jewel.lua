@@ -124,4 +124,9 @@ Radius: Very Large
 Passives in radius are Conquered by the Abyssals
 Historic
 ]],
+[[
+Prism of Belief
+Diamond
+UniqueDomhanSiro2
+]],
 }

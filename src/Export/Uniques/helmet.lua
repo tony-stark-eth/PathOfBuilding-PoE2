@@ -568,4 +568,22 @@ UniqueGlobalItemAttributeRequirements2
 {variant:1}UniqueSupportGemLimit1[1,1]
 {variant:2}UniqueSupportGemLimit1
 ]],
+[[
+Fidelio
+Shaded Mask
+UniqueLuckyDeflectionIfBrokenStealthRecently1
+UniqueSurpriseEnemiesOnStealthLost1
+UniqueCurtainCall1
+UniqueLocalIncreasedEvasionAndEnergyShield22
+UniqueDexterityAndIntelligence2
+]],
+[[
+Abyssus
+Goliath Greathelm
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent33
+UniqueLocalCriticalStrikeChance20
+UniqueAllAttributes15
+UniqueRageAlsoGrantsLifeOnKill1
+UniqueDestroyEnemiesOnKillingBlow1
+]],
 }

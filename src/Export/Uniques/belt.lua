@@ -237,4 +237,24 @@ UniqueCharmChargesToLifeFlasks1
 {variant:3}UniqueCorruptedSkillCostEfficiencyDuringFlaskEffect1
 {variant:3}UniqueCorruptedCharmDuration1
 ]],
+[[
+Molten Tenet
+Plate Belt
+UniqueGainPhysicalAsFireDamage1
+UniqueStrength29
+UniqueFireResist3
+UniqueArmourAppliesToFireDamage1
+UniqueEnemiesInPresenceGainPhysicalAsFire1
+UniqueFireDamagePreventedRecouped1
+]],
+[[
+Siegebreaker
+Ornate Belt
+UniqueGrantsSkillBunkerbuster1
+UniqueMinionResummonTimeBunkerbuster1
+UniqueIncreasedLife24
+UniqueStrength21
+UniqueMinionLife1
+UniqueMinionLifeRegeneration1
+]],
 }

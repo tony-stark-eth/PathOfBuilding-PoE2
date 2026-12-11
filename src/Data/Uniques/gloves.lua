@@ -406,4 +406,27 @@ Immobilise enemies at 50% buildup instead of 100%
 {variant:1}Enemies Immobilised by you take 25% less Damage
 {variant:2}Enemies Immobilised by you take 20% more Damage
 ]],
+[[
+Pledge of Absolution
+Burnished Gauntlets
+(80-120)% increased Armour and Evasion
+(8-14)% increased Attack Speed
+Gain Deflection Rating equal to 100% of Missing Armour
+(80-100)% increased Armour Break Duration
+Break your Armour equal to 1% of Physical Damage you deal with Hits
+You have Divine Strikes while your Armour is Fully Broken
+Hits against you Break Armour equal to (40-60)% of Physical Damage
+]],
+[[
+The Master's Reach
+Tethering Bands
+Implicits: 1
+Grants Skill: Level (1-20) Untether
+(200-300)% increased Armour and Energy Shield
++(75-125) to maximum Life
++(15-25) to Intelligence
+Reveal Weaknesses against Rare and Unique enemies
+Eat a Soul when you Hit an enemy with an Open Weakness
+(80-100)% of damage taken from enemies with an Open Weakness Recouped as Life
+]],
 }

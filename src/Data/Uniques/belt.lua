@@ -301,4 +301,31 @@ Has (1-3) Charm Slot
 Corrupted Blood cannot be inflicted on you
 {variant:1,2}(10-30)% increased Charm Charges used
 ]],
+[[
+Molten Tenet
+Plate Belt
+Implicits: 2
++(140-180) to Armour
+Has (1-3) Charm Slot
+Gain 10% of Physical Damage as Extra Fire Damage
++(10-20) to Strength
++(25-50)% to Fire Resistance
++(25-50)% of Armour also applies to Fire Damage
+Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage
+10% of Fire Damage prevented Recouped as Life
+]],
+[[
+Siegebreaker
+Ornate Belt
+Requires Level 50
+Implicits: 3
+Grants Skill: Level (1-20) Bunkerbuster
+Has (1-3) Charm Slot
+(10-15)% reduced Charm Charges used
++(60-100) to maximum Life
++(20-30) to Strength
+Minions have (20-30)% increased maximum Life
+Minions Regenerate (1-2)% of maximum Life per second
+-1.5 seconds to Minion Revival timer when you cast Bunkerbuster
+]],
 }

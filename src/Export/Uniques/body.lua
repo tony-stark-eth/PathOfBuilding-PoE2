@@ -853,4 +853,54 @@ Garment
 League: Dawn of the Hunt
 Sockets: J J J J J J
 ]],
+[[
+The Wanderer
+Leather Vest
+UniqueAilmentThreshold3
+UniqueExperienceIncrease2
+UniqueExperiencePerLevel1
+UniqueNoMovementPenaltyFromArmor1
+UniqueNoItemRarity1
+UniqueWayfarer1
+]],
+[[
+Vow of Noama
+Wayfarer Jacket
+UniqueGrantsSkillDancingMirages1
+UniqueLocalIncreasedEvasionAndEnergyShield16
+RingImplicitLightningResistance1
+UniqueReducedDamageIfNotHitRecently1
+IncreasedEvasionIfHitRecentlyUnique___1
+]],
+[[
+The Biting Gale
+Full Plate
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent34
+UniqueIncreasedLife24
+UniqueAllResistances30
+UniqueDeflectAllHitsWhileYouHaveEnduranceCharges1
+UniqueDeflectDamagePrevented2
+UniqueLoseXEnduranceChargesWhenYouDeflect1
+]],
+[[
+Loreweave
+Ornate Ringmail
+UniqueAddedPhysicalDamage1
+UniqueAdditionalGemQuality1
+UniqueIncreasedAccuracy1
+UniqueIncreasedMana2
+UniqueItemFoundRarityIncrease6
+UniqueIncreasedCastSpeed2
+UniqueMaximumResistancesOverride1
+]],
+[[
+The Leviathan
+Chieftain Cuirass
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent33
+UniqueIncreasedSpirit17
+UniqueFireAndColdResistance1
+UniqueGainLeviathanPlates1
+UniqueLeviathanPlateStacks1
+UniqueLightningResistanceDoesNotExist1
+]],
 }

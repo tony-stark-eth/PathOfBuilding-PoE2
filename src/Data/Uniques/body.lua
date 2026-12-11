@@ -872,4 +872,56 @@ Garment
 League: Dawn of the Hunt
 Sockets: J J J J J J
 ]],
+[[
+The Wanderer
+Leather Vest
++(100-150) to Ailment Threshold
+20% increased Experience gain
+1% reduced Experience gained per 5 Player levels
+Ignore all Movement Penalties from Armour
+You cannot increase the Rarity of Items found
+Wayfarer
+]],
+[[
+Vow of Noama
+Wayfarer Jacket
+Implicits: 1
+Grants Skill: Level (1-20) Dancing Mirages
+(150-200)% increased Evasion and Energy Shield
++(20-30)% to Lightning Resistance
+20% less Damage taken if you have not been Hit Recently
+100% increased Evasion Rating if you have been Hit Recently
+]],
+[[
+The Biting Gale
+Full Plate
+Requires Level 50
+(70-100)% increased Armour
++(60-100) to maximum Life
++(10-15)% to all Elemental Resistances
+Deflect all Hits you take while you have Endurance Charges
+-10% to amount of Damage Prevented by Deflection
+Lose 1 Endurance Charge when you take Damage from a Deflected Hit
+]],
+[[
+Loreweave
+Ornate Ringmail
+Adds (1-4) to (8-12) Physical Damage to Attacks
++(200-300) to Accuracy Rating
++(20-30) to maximum Mana
+(6-15)% increased Rarity of Items found
++(2-5)% to Quality of all Skills
+(7-10)% increased Cast Speed
+Your Maximum Resistances are (75-80)%
+]],
+[[
+The Leviathan
+Chieftain Cuirass
+(150-300)% increased Armour
++(30-50) to Spirit
++(35-50)% to Fire and Cold Resistances
+Gain 1 Leviathan Scale every 4 seconds
+Gain 3 Leviathan Scales for each Endurance Charge you consume
+You have no Lightning Resistance
+]],
 }

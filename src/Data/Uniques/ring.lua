@@ -430,4 +430,12 @@ You can only Socket Emerald Jewels in this item
 {variant:2}+(5-10)% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier
 {variant:1}Lightning Resistance is unaffected by Area Penalties
 ]],
+[[
+Grip of Kulemak
+Abyssal Signet
+Implicits: 1
+Inflict Abyssal Wasting on Hit
+(20-30)% reduced Presence Area of Effect
+(20-30)% reduced Light Radius
+]],
 }

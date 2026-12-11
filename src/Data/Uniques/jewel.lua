@@ -126,4 +126,10 @@ Radius: Very Large
 Passives in radius are Conquered by the Abyssals
 Historic
 ]],
+[[
+Prism of Belief
+Diamond
+Requires Level 46
++1 to Level of all Skills
+]],
 }

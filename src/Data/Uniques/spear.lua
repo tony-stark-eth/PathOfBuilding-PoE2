@@ -135,4 +135,16 @@ Strikes deal Splash Damage
 Knocks Back Enemies on Hit
 Cannot use Projectile Attacks
 ]],
+[[
+Riptide
+Seaglass Spear
+Implicits: 2
+Grants Skill: Spear Throw
+Strikes are Ancestrally Boosted, no more than once every 6 seconds
+Adds (118-138) to (212-242) Cold Damage
+Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets
++(5-7)% to Critical Hit Chance
++(20-30) to Dexterity
+(200-300)% increased Freeze Buildup inflicted on Parried targets
+]],
 }

@@ -277,4 +277,22 @@ UniqueDodgeRollAvoidAllDamage1
 {variant:3}UniqueOverencumbranceOnDodge1
 {variant:3}UniqueUnaffectedBySlowsWhileSprinting1
 ]],
+[[
+Nightwalker
+Frayed Shoes
+UniqueShadowstepSkill1
+UniqueMaximumShades1
+UniqueMovementSpeedWhileStealth1
+UniqueMovementVelocity12
+UniqueLocalBaseEvasionRatingAndEnergyShield4
+]],
+[[
+Kaom's Roots
+Monument Greaves
+UniqueIncreasedLife60
+UniqueCannotBeKnockedBack1
+UniqueCannotBeLightStunned2
+UniqueNoSlowPotency2
+UniqueMountainsWake1
+]],
 }

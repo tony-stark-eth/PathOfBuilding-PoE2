@@ -350,4 +350,10 @@ UniqueAllAttributes9
 {variant:1}UniqueLightningResistanceNoPenalty1
 {variant:2}UniqueFireAndLightningRestPerColdResItem1
 ]],
+[[
+Grip of Kulemak
+Abyssal Signet
+TokenOfPassageReducedPresenceUnique_1
+TokenOfPassageReducedLightUnique_1
+]],
 }

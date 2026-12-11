@@ -78,4 +78,14 @@ UniqueIncreasedMana41
 UniqueChaosResist29
 UniqueSpellWitherOnHitChance1
 ]],
+[[
+Ashcaller
+Searing Wand
+UniqueSummonSpiritOfNgamahu1
+UniqueDamageGainedAsFire4
+UniqueBoostXFireSpellsOnCollectingFireInfusion1
+UniqueAncestralBoostEffectPerAncestralSpirit1
+UniqueMaximumFireInfusions1
+UniqueFireDamageOnWeapon1
+]],
 }
