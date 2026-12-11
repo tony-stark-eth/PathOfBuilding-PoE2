@@ -79,7 +79,7 @@ Prefix: IncreasedLife6
 Armour/Energy Shield Gloves
 Runeforged Adherent Cuffs
 Crafted: true
-Prefix: LocalBaseArmourAndEnergyShield3_
+Prefix: LocalBaseArmourAndEnergyShield3
 Prefix: LocalIncreasedArmourAndEnergyShield5
 Prefix: IncreasedLife6
 ]],[[
@@ -137,8 +137,6 @@ Prefix: IncreasedLife9
 Movement Speed Chest
 Falconer's Jacket
 Crafted: true
-Prefix: LocalIncreasedEvasionRating5
-Prefix: LocalIncreasedEvasionRatingPercent5
 Prefix: IncreasedLife9
 ]],[[
 Spirit Chest
@@ -197,28 +195,28 @@ Prefix: MovementVelocity5
 Armour Shield
 Runeforged Tawhoan Tower Shield
 Crafted: true
-Prefix: LocalIncreasedBlockPercentage5
+Prefix: LocalBlockChance3
 Prefix: LocalIncreasedPhysicalDamageReductionRatingPercent5
 Prefix: IncreasedLife8
 ]],[[
 Evasion Shield
 Runeforged Desert Buckler
 Crafted: true
-Prefix: LocalIncreasedBlockPercentage5
+Prefix: LocalBlockChance3
 Prefix: LocalIncreasedEvasionRatingPercent5
 Prefix: IncreasedLife8
 ]],[[
 Armour/Evasion Shield
 Runeforged Golden Targe
 Crafted: true
-Prefix: LocalIncreasedBlockPercentage5
+Prefix: LocalBlockChance3
 Prefix: LocalIncreasedArmourAndEvasion5
 Prefix: IncreasedLife8
 ]],[[
 Armour/Energy Shield Shield
 Runeforged Blacksteel Crest Shield
 Crafted: true
-Prefix: LocalIncreasedBlockPercentage5
+Prefix: LocalBlockChance3
 Prefix: LocalIncreasedArmourAndEnergyShield5
 Prefix: IncreasedLife8
 ]],
@@ -229,7 +227,7 @@ Hallowed Focus
 Crafted: true
 Prefix: LocalIncreasedEnergyShield8
 Prefix: LocalIncreasedEnergyShieldPercent6
-Suffix: GlobalSpellGemsLevel2
+Prefix: GlobalSpellGemsLevelFociPrefix1
 ]],
 -- Amulets
 [[
@@ -321,7 +319,7 @@ Crafted: true
 Ring
 Pearl Ring
 Crafted: true
-Suffix: IncreasedCastSpeed3
+Suffix: CastSpeedJewellery2
 ]],[[
 Ring
 Emerald Ring
@@ -361,7 +359,7 @@ Toxic Quiver
 Crafted: true
 Prefix: DamageWithBows4
 Suffix: IncreasedAttackSpeed3
-Suffix: GlobalProjectileSkillGemLevel2
+Suffix: GlobalProjectileSkillGemLevel1
 ]],[[
 +2 Critical Quiver
 Visceral Quiver
@@ -369,7 +367,7 @@ Crafted: true
 Prefix: DamageWithBows4
 Suffix: AttackCriticalStrikeMultiplier3
 Suffix: AttackCriticalStrikeChance3
-Suffix: GlobalProjectileSkillGemLevel2
+Suffix: GlobalProjectileSkillGemLevel1
 ]],
 -- Sceptres
 [[
@@ -378,7 +376,7 @@ Rattling Sceptre
 Crafted: true
 Prefix: LocalIncreasedSpiritPercent5
 Prefix: NearbyAlliesAllDamage5
-Suffix: GlobalMinionSpellSkillGemLevelWeapon4
+Prefix: GlobalMinionSpellSkillGemLevelWeaponPrefix4
 ]],[[
 Discipline Sceptre
 Stoic Sceptre
@@ -414,7 +412,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Elemental Bow
@@ -424,7 +422,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Physical Bow
@@ -434,7 +432,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Elemental Bow
@@ -444,7 +442,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Physical Bow
@@ -454,7 +452,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Elemental Bow
@@ -464,7 +462,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],[[
 +4 Chaos Bow
@@ -473,7 +471,7 @@ Crafted: true
 Prefix: LocalAddedFireDamage8
 Prefix: WeaponElementalDamage4
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelWeapon4
 ]],
 -- Crossbows
@@ -483,9 +481,9 @@ Desolate Crossbow
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
-Prefix: LocalAddedPhysicalDamage6
+Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Elemental Crossbow
@@ -495,7 +493,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Physical Crossbow
@@ -503,9 +501,9 @@ Siege Crossbow
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
-Prefix: LocalAddedPhysicalDamage6
+Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Elemental Crossbow
@@ -515,7 +513,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Physical Crossbow
@@ -523,9 +521,9 @@ Gemini Crossbow
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
-Prefix: LocalAddedPhysicalDamage6
+Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Elemental Crossbow
@@ -535,7 +533,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Physical Crossbow
@@ -543,9 +541,9 @@ Flexed Crossbow
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
-Prefix: LocalAddedPhysicalDamage6
+Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],[[
 +6 Elemental Crossbow
@@ -555,7 +553,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed2
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalProjectileSkillGemLevelTwoHandWeapon4
 ]],
 -- One Hand Maces
@@ -567,7 +565,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 Elemental 1H Mace
@@ -577,7 +575,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 Physical 1H Mace
@@ -587,7 +585,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 Elemental 1H Mace
@@ -597,7 +595,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 Physical 1H Mace
@@ -607,7 +605,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 Elemental 1H Mace
@@ -617,7 +615,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],
 -- Two Hand Maces
@@ -629,7 +627,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental 2H Mace
@@ -639,7 +637,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Physical 2H Mace
@@ -649,7 +647,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental 2H Mace
@@ -659,7 +657,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Physical 2H Mace
@@ -669,7 +667,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental 2H Mace
@@ -679,7 +677,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Physical 2H Mace
@@ -689,7 +687,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental 2H Mace
@@ -699,7 +697,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],
 -- Warstaves
@@ -711,7 +709,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental Staff
@@ -721,7 +719,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Physical Staff
@@ -731,7 +729,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental Staff
@@ -741,7 +739,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Physical Staff
@@ -751,7 +749,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental Staff
@@ -761,7 +759,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental Staff
@@ -771,7 +769,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],
 -- Spell Staves
@@ -779,41 +777,37 @@ Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 Fire Staff
 Ashen Staff
 Crafted: true
-Prefix: SpellDamageOnTwoHandWeapon6
-Prefix: SpellDamageGainedAsFire5
-Prefix: FireDamagePrefixOnTwoHandWeapon6
-Suffix: GlobalFireSpellGemsLevelTwoHandWeapon4
+Prefix: MoreSpellDamageOnTwoHandWeapon6
+Prefix: SpellDamageGainedAsFireTwoHand5
+Prefix: GlobalFireSpellGemsLevelTwoHandWeaponPrefix4
 ]],[[
 Fire Staff
 Pyrophyte Staff
 Crafted: true
-Prefix: SpellDamageOnTwoHandWeapon6
-Prefix: SpellDamageGainedAsFire5
-Prefix: FireDamagePrefixOnTwoHandWeapon6
+Prefix: MoreSpellDamageOnTwoHandWeapon6
+Prefix: SpellDamageGainedAsFireTwoHand5
 ]],[[
 Cold Staff
 Gelid Staff
 Crafted: true
-Prefix: SpellDamageOnTwoHandWeapon6
-Prefix: SpellDamageGainedAsCold5
-Prefix: ColdDamagePrefixOnTwoHandWeapon6
-Suffix: GlobalColdSpellGemsLevelTwoHandWeapon4
+Prefix: MoreSpellDamageOnTwoHandWeapon6
+Prefix: SpellDamageGainedAsColdTwoHand5
+Prefix: GlobalColdSpellGemsLevelTwoHandWeaponPrefix4
 Suffix: FreezeDamageIncrease4
 ]],[[
 Lightning Staff
 Voltaic Staff
 Crafted: true
-Prefix: SpellDamageOnTwoHandWeapon6
-Prefix: SpellDamageGainedAsLightning5
-Prefix: LightningDamagePrefixOnTwoHandWeapon6
+Prefix: MoreSpellDamageOnTwoHandWeapon6
+Prefix: SpellDamageGainedAsLightningTwoHand5
 ]],[[
 Elemental Staff
 Chiming Staff
 Crafted: true
-Prefix: SpellDamageOnTwoHandWeapon6
-Prefix: SpellDamageAndManaOnTwoHandWeapon6
+Prefix: MoreSpellDamageOnTwoHandWeapon6
+Prefix: MoreSpellDamageAndManaOnTwoHandWeapon6
 Prefix: IncreasedManaTwoHandWeapon9
-Suffix: GlobalSpellGemsLevelTwoHandWeapon3
+Prefix: GlobalSpellGemsLevelTwoHandWeaponPrefix3
 Suffix: IncreasedCastSpeedTwoHand5
 ]],
 -- Wands
@@ -821,42 +815,33 @@ Suffix: IncreasedCastSpeedTwoHand5
 Chaos Wand
 Withered Wand
 Crafted: true
-Prefix: ChaosDamagePrefixOnWeapon6
-Prefix: SpellDamageOnWeapon6
-Prefix: SpellDamageAndManaOnWeapon5
-Suffix: GlobalChaosSpellGemsLevelWeapon4
+Prefix: MoreSpellDamageOnWeapon6
+Prefix: MoreSpellDamageAndManaOnWeapon5
+Prefix: GlobalChaosSpellGemsLevelWeaponPrefix3
 ]],[[
 Physical Wand
 Bone Wand
 Crafted: true
-Prefix: PhysicalDamagePrefixOnWeapon6
-Prefix: SpellDamageOnWeapon6
-Prefix: SpellDamageAndManaOnWeapon5
-Suffix: GlobalPhysicalSpellGemsLevelWeapon4
+Prefix: MoreSpellDamageOnWeapon6
+Prefix: MoreSpellDamageAndManaOnWeapon5
+Prefix: GlobalPhysicalSpellGemsLevelWeaponPrefix3
 ]],[[
 Fire Wand
 Volatile Wand
 Crafted: true
-Prefix: FireDamagePrefixOnWeapon6
-Prefix: SpellDamageOnWeapon6
-Prefix: SpellDamageAndManaOnWeapon5
-Suffix: GlobalFireSpellGemsLevelWeapon4
+Prefix: MoreSpellDamageOnWeapon6
+Prefix: MoreSpellDamageAndManaOnWeapon5
+Prefix: GlobalFireSpellGemsLevelWeaponPrefix3
 ]],[[
 Elemental Wand
 Attuned Wand
 Crafted: true
-Prefix: FireDamagePrefixOnWeapon6
-Prefix: ColdDamagePrefixOnWeapon6
-Prefix: LightningDamagePrefixOnWeapon6
-Suffix: GlobalSpellGemsLevelWeapon4
+Prefix: GlobalSpellGemsLevelWeaponPrefix3
 ]],[[
 Elemental Wand
 Siphoning Wand
 Crafted: true
-Prefix: FireDamagePrefixOnWeapon6
-Prefix: ColdDamagePrefixOnWeapon6
-Prefix: LightningDamagePrefixOnWeapon6
-Suffix: GlobalSpellGemsLevelWeapon4
+Prefix: GlobalSpellGemsLevelWeaponPrefix3
 ]],
 -- Talisman
 [[
@@ -867,7 +852,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamageTwoHand6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
 Elemental Talisman
@@ -877,7 +862,7 @@ Prefix: LocalAddedFireDamageTwoHand8_
 Prefix: LocalAddedColdDamageTwoHand8
 Prefix: LocalAddedLightningDamageTwoHand8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],
 -- Not in game yet.
@@ -906,7 +891,7 @@ Prefix: LocalIncreasedPhysicalDamagePercent5
 Prefix: LocalIncreasedPhysicalDamagePercentAndAccuracyRating5
 Prefix: LocalAddedPhysicalDamage6
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 +4 Elemental Spear
@@ -916,7 +901,7 @@ Prefix: LocalAddedFireDamage8
 Prefix: LocalAddedColdDamage8
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],[[
 +4 Lightning Spear
@@ -925,7 +910,7 @@ Crafted: true
 Prefix: WeaponElementalDamage5
 Prefix: LocalAddedLightningDamage8
 Suffix: LocalIncreasedAttackSpeed3
-Suffix: LocalCriticalStrikeChance3
+Suffix: LocalIncreasedCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelWeapon4
 ]],---- Flails
 ---setBase Abyssal Flail, Physical %s, [ ] -- For some reason Flails and Spears don't grab the BaseGroup like maces and axes do.
