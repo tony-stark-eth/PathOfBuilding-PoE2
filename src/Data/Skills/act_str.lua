@@ -7893,6 +7893,7 @@ skills["InfernalCryCorpseExplosionPlayer"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "infernal_cry_corpse_explosion",
 			baseFlags = {
+				attack = true,
 				area = true,
 				hit = true,
 			},
