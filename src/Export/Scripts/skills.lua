@@ -130,12 +130,14 @@ directiveTable.skill = function(state, args, out)
 		displayName = args
 	end
 	state.infoGrantedId = grantedId
-	out:write('skills["', grantedId, '"] = {\n')
 	local granted = dat("GrantedEffects"):GetRow("Id", grantedId)
 	if not granted then
-		ConPrintf('Unknown GE: "'..grantedId..'"')
+		-- Renamed or removed in the game files: leave the skill out instead of stopping the export
+		ConPrintf('Unknown GE: "'..grantedId..'", skill left out')
+		state.skipUntil = "skillEnd"
 		return
 	end
+	out:write('skills["', grantedId, '"] = {\n')
 	local gemEffect = dat("GemEffects"):GetRow("GrantedEffect", granted)
 	local secondaryEffect
 	if not gemEffect then
@@ -487,8 +489,11 @@ end
 directiveTable.set = function(state, args, out)
 	local statSetId = args
 	local originalGrantedEffectStatSet = dat("GrantedEffectStatSets"):GetRow("Id", statSetId)
-	if dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet) == nil or originalGrantedEffectStatSet == nil then
-		ConPrintf(args.." is not a valid Granted Effect")
+	if originalGrantedEffectStatSet == nil or dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet) == nil then
+		-- Renamed or removed in the game files: leave the set out (up to its #mods) instead of stopping the export
+		ConPrintf(args.." is not a valid Granted Effect, set left out")
+		state.skipUntil = "mods"
+		return
 	end
 	local grantedEffectStatSet = copyTableSafe(originalGrantedEffectStatSet, false, true)
 	local statsPerLevel = copyTableSafe(dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet), false, true)
