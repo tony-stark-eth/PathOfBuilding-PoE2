@@ -17,7 +17,7 @@ Implicits: 1
 {variant:1,2,3}Bow Attacks fire 3 additional Arrows
 Gain (20-30) Life per enemy killed
 Gain (12-18) Mana per enemy killed
-{variant:4}+(250-330)% Surpassing chance to fire an additional Arrow
+{variant:4}Bow Attacks have +(250-330)% Surpassing chance to fire an additional Projectile
 ]],[[
 Doomfletch
 Composite Bow
@@ -27,8 +27,8 @@ Variant: Current
 Adds (5-7) to (10-12) Physical Damage
 +10 to Dexterity
 (30-50)% increased Mana Regeneration Rate
-{variant:1}Attacks with this Weapon gain 50% of Physical damage as Extra damage of each Element
-{variant:2}Attacks with this Weapon gain 100% of Physical damage as Extra damage of each Element
+{variant:1}Attacks with this Weapon Gain 50% of Physical damage as extra damage of each Element
+{variant:2}Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element
 ]],[[
 Fairgraves' Curse
 Artillery Bow
@@ -37,8 +37,8 @@ Implicits: 2
 Grants Skill: Level (1-20) Phantasmal Arrow
 50% reduced Projectile Range
 Adds (76-98) to (126-193) Fire Damage
-(30-50)% increased Flammability Magnitude
-(10-20)% increased Ignite Magnitude
+(200-300)% increased Flammability Magnitude
+(75-100)% increased Ignite Magnitude
 30% reduced Life Recovery rate
 -30 Physical Damage taken from Hits
 Attack Hits inflict Spectral Fire for 8 seconds
@@ -114,8 +114,8 @@ Variant: Pre 0.4.0
 Variant: Current
 {variant:1}Adds 1 to (200-300) Lightning Damage
 {variant:2}Adds 1 to (300-500) Lightning Damage
-(10-15)% increased Attack Speed
 100% of Lightning Damage Converted to Chaos Damage
+(10-15)% increased Attack Speed
 Chaos Damage from Hits also Contributes to Shock Chance
 ]],[[
 Widowhail

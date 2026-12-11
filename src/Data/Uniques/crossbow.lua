@@ -11,8 +11,8 @@ Grants Skill: Level (1-20) Gemini Surge
 Loads an additional bolt
 Adds (14-21) to (25-37) Physical Damage
 +5% to Critical Hit Chance
-(15-25)% increased Reload Speed
-When you reload, triggers Gemini Surge to alternately
+(15-25)% increased Reload speed
+When you Reload, triggers Gemini Surge to alternately
 gain (2-6) Cold Surges or (2-6) Fire Surges
 ]],[[
 The Last Lament
@@ -22,7 +22,7 @@ Implicits: 1
 Grants Skill: Level (1-20) Compose Requiem
 (250-300)% increased Physical Damage
 (10-20)% increased Attack Speed
-(40-60)% reduced Reload Speed
+(40-60)% reduced Reload speed
 Leeches (5-10)% of Physical Damage as Life
 (10-20)% chance to load a bolt into all Crossbow skills on Kill
 Sacrifice 300 Life to not consume the last bolt when firing
@@ -45,7 +45,7 @@ Implicits: 1
 (20-30)% increased Bolt Speed
 (40-60)% increased Physical Damage
 (30-40)% increased Attack Speed
-30% reduced Reload Speed
+30% reduced Reload speed
 Bolts fired by Crossbow Attacks have 100% chance to not
 expend Ammunition if you've Reloaded Recently
 ]],[[
@@ -57,7 +57,7 @@ Cannot load or fire Ammunition
 (300-400)% increased Physical Damage
 Hits with this Weapon have no Critical Damage Bonus
 (20-40)% reduced Cooldown Recovery Rate
-Gain 1 Explosive Rhythm every (2-3) times you use a Grenade Skill
- Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds
+Gain 1 Explosive Rhythm every (1-2) time you use a Grenade Skill
+Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds
 ]],
 }

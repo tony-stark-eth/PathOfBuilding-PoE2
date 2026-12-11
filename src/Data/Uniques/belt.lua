@@ -12,8 +12,8 @@ Has (1-3) Charm Slot
 (20-30)% increased Charm Charges gained
 +(50-100) to maximum Mana
 (10-50)% reduced Charm Effect Duration
-+2 Charm Slots
 +(15-25) to Dexterity
+Has +2 Charm Slots
 (20-30)% increased Charm Charges gained
 ]],[[
 Birthright Buckle
@@ -113,8 +113,8 @@ Implicits: 2
 (20-30)% increased Stun Threshold
 Has (1-3) Charm Slot
 +(40-60) to maximum Life
-+(20-40) to Strength
-+(20-40) to Dexterity
++(10-20) to Strength
++(10-20) to Dexterity
 When you kill a Rare monster, you gain its Modifiers for 60 seconds
 ]],[[
 Infernoclasp
@@ -131,7 +131,7 @@ Has (1-3) Charm Slot
 +(10-20) to Strength
 +(3-5)% to Maximum Fire Resistance
 {variant:1}+(25-35)% to Fire Resistance
-{variant:2,3}+(30-50)% to Fire Resistance
+{variant:2,3}+(25-50)% to Fire Resistance
 ]],[[
 Ingenuity
 Utility Belt
@@ -142,7 +142,7 @@ Variant: Current
 Implicits: 2
 Has (1-3) Charm Slot
 20% of Flask Recovery applied Instantly
-{variant:2}+(1-2) Charm Slot
+{variant:2}Has +(1-2) Charm Slot
 {variant:2,3}(-20-20)% reduced Charm Charges gained
 {variant:2,3}(-10-10)% reduced Charm Charges used
 {variant:2,3}(20-30)% increased bonuses gained from left Equipped Ring
@@ -156,12 +156,12 @@ Variant: Current
 Implicits: 2
 (20-30)% increased Mana Recovery from Flasks
 Has (1-3) Charm Slot
-(-25-25)% reduced Flask Life Recovery rate
-(-25-25)% reduced Flask Mana Recovery rate
+50% reduced Flask Life Recovery rate
+50% reduced Flask Mana Recovery rate
 {variant:1}Life Flasks gain (0-0.25) charges per Second
-{variant:2}Life Flasks gain 0.25 charges per Second
+{variant:2}Life Flasks gain (1-2) charges per Second
 {variant:1}Mana Flasks gain (0-0.25) charges per Second
-{variant:2}Mana Flasks gain 0.25 charges per Second
+{variant:2}Mana Flasks gain (1-2) charges per Second
 ]],[[
 Mageblood
 Utility Belt
@@ -213,7 +213,7 @@ Implicits: 2
 (20-30)% increased Life Recovery from Flasks
 Has (1-3) Charm Slot
 +(40-50) to Strength
-+(10-15)% to Cold Resistance
++(30-45)% to Cold Resistance
 50% increased Flask Charges used
 100% increased Flask Charges gained
 ]],[[
@@ -223,7 +223,7 @@ Implicits: 2
 (20-30)% increased Life Recovery from Flasks
 Has (1-3) Charm Slot
 +(30-50) to maximum Mana
-+(5-10)% to all Elemental Resistances
++(10-15)% to all Elemental Resistances
 50% of Damage taken Recouped as Mana
 ]],[[
 Ryslatha's Coil
@@ -234,7 +234,7 @@ Has (1-3) Charm Slot
 +(80-100) to maximum Life
 (30-50)% increased Flask Life Recovery rate
 (30-40)% more maximum Physical Attack Damage
-(30-40)% less minimum Physical Attack Damage
+30% less minimum Physical Attack Damage
 ]],[[
 Shavronne's Satchel
 Fine Belt
@@ -295,8 +295,8 @@ Has (1-3) Charm Slot
 {variant:3}(25-50)% increased Corrupted Charms effect duration
 50% of Charges consumed by used Charms are granted to your Life Flasks
 {variant:3}50% of Charges consumed by used Life Flasks are granted to your Charms
-{variant:1}+(0-2) Charm Slot
 +(10-30) to Strength
+{variant:1}Has +(0-2) Charm Slot
 {variant:3}Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect
 Corrupted Blood cannot be inflicted on you
 {variant:1,2}(10-30)% increased Charm Charges used

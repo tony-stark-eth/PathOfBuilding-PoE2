@@ -75,7 +75,7 @@ Variant: Current
 {variant:3}(700-800)% increased Armour
 {variant:4}(500-600)% increased Armour
 {variant:1}+5% to all Maximum Elemental Resistances
-{variant:2,3,4}-(5-1)% to all Maximum Elemental Resistances
+{variant:2,3,4}-(10-5)% to all Maximum Elemental Resistances
 +(200-300) to Stun Threshold
 Take no Extra Damage from Critical Hits
 ]],[[
@@ -84,8 +84,8 @@ Iron Cuirass
 Variant: Pre 0.1.1
 Variant: Current
 (120-160)% increased Armour
-{variant:1}10% chance to inflict Bleeding on Hit
-{variant:2}50% chance to inflict Bleeding on Hit
+{variant:1}10% chance to inflict Bleeding
+{variant:2}50% chance to inflict Bleeding
 50% reduced Slowing Potency of Debuffs on You
 (15-20) to (25-30) Physical Thorns damage
 ]],[[
@@ -137,7 +137,7 @@ Kingsguard
 Full Plate
 +(60-80) to maximum Life
 +(40-60) to maximum Mana
-+(5-10)% to all Elemental Resistances
++(10-15)% to all Elemental Resistances
 25% reduced Endurance Charge Duration
 Recover 5% of maximum Life for each Endurance Charge consumed
 ]],[[
@@ -210,23 +210,20 @@ Variant: Current
 {variant:2}(3-5) Life Regeneration per second
 {variant:1}Gain 3 Rage when Hit by an Enemy
 {variant:2}Gain 5 Rage when Hit by an Enemy
-Gain 10 Rage when Critically Hit by an Enemy
+Gain 30 Rage when Critically Hit by an Enemy
 ]],[[
 Dustbloom
 Studded Vest
 (100-150)% increased Evasion Rating
 +(20-30)% to Cold Resistance
 Maximum 10 Fragile Regrowth
-0.5% of maximum Life Regenerated per second per Fragile Regrowth
-10% increased Mana Regeneration Rate per Fragile Regrowth
-Lose all Fragile Regrowth when Hit
 Gain 1 Fragile Regrowth each second
 ]],[[
 Foxshade
 Quilted Vest
-+(50-70) to Evasion Rating
++(80-120) to Evasion Rating
 +(20-30) to Dexterity
-10% increased Movement Speed when on Full Life
+20% increased Movement Speed when on Full Life
 100% increased Evasion Rating when on Full Life
 ]],[[
 Hyrri's Ire
@@ -256,7 +253,7 @@ Variant: Current
 {variant:2,3}(60-80)% increased Evasion Rating
 {variant:1}+(30-50) to maximum Life
 {variant:2,3}+(60-80) to maximum Life
-+(17-23)% to Chaos Resistance
++(17-31)% to Chaos Resistance
 {variant:3}Gain Deflection Rating equal to (40-60)% of Evasion Rating
 (10-20) Life Regeneration per second
 Cannot be Poisoned
@@ -288,7 +285,7 @@ Sands of Silk
 Shrouded Vest
 League: Dawn of the Hunt
 Implicits: 1
-Grants Skill: Level (1-20) Blink
+Grants Skill: Level (1-20) Sand Blink
 (50-100)% increased Evasion Rating
 +(50-80) to maximum Mana
 +(10-20) to Dexterity
@@ -302,8 +299,8 @@ League: Dawn of the Hunt
 (100-150)% increased Evasion Rating
 +(80-120) to maximum Life
 +(10-30) to Spirit
-(40-60)% reduced Poison Duration on you
 (40-60)% reduced Duration of Bleeding on You
+(40-60)% reduced Poison Duration on you
 You can have two Companions of different types
 ]],
 
@@ -502,19 +499,19 @@ The Fallen Formation
 Lamellar Mail
 Source: No longer obtainable
 League: Dawn of the Hunt
-(100-200)% increased Armour and Evasion
+(90-125)% increased Armour and Evasion
 +(20-30) to Strength
 +(20-30) to Dexterity
 (8-12) Life Regeneration per second
--20 to maximum Valour
-Banners always have maximum Valour
+UniqueMaximumValour1
+UniqueValourAlwaysMaximum1
 ]],[[
 Irongrasp
 Vagabond Armour
 Variant: Pre 0.1.1
 Variant: Current
 (100-150)% increased Armour and Evasion
-{variant:2}+(20-30) to Strength
+{variant:2}+100 to Strength
 +(100-150) to Stun Threshold
 Iron Grip
 Iron Will
@@ -565,9 +562,9 @@ Pragmatism
 Explorer Armour
 Source: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}
 Requires Level 52
-(200-300)% increased Armour and Evasion
+(200-260)% increased Armour and Evasion
 +(10-20)% to all Elemental Resistances
--17% to Chaos Resistance
++17% to Chaos Resistance
 Charms use no Charges
 ]],[[
 The Sunken Vessel
@@ -603,13 +600,13 @@ Variant: Current
 (50-100)% increased Armour and Energy Shield
 {variant:1}25% reduced maximum Life
 {variant:2}(10-15)% increased maximum Life
-Life Leech can Overflow Maximum Life
 (40-60)% reduced Duration of Bleeding on You
+Life Leech can Overflow maximum Life
 ]],[[
 Decree of Loyalty
 Ancient Mail
 League: Runes of Aldur
-(200-300)% increased Armour and Energy Shield
+(100-200)% increased Armour and Energy Shield
 +(15-25) to Strength and Intelligence
 +(1-5)% to Maximum Chaos Resistance
 Convert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%
@@ -620,7 +617,7 @@ Enfolding Dawn
 Pilgrim Vestments
 (50-100)% increased Armour and Energy Shield
 +100 to Spirit
-+(5-15)% to all Elemental Resistances
++(10-20)% to all Elemental Resistances
 Gain no inherent bonus from Intelligence
 ]],[[
 Reverie
@@ -641,13 +638,13 @@ Implicits: 1
 {variant:3}Non-Unique Life Flasks apply their Effects constantly
 {variant:3}Recovery from Life Flasks cannot be Instant
 {variant:3}Recovery from your Life Flasks cannot be applied to anything other than you
-{variant:3}(40-60)% less Life Flask Recovery
+{variant:3}(60-70)% less Life Flask Recovery
 ]],[[
 Icetomb
 Mail Vestments
 +(20-30) to Strength
 +(20-30) to Intelligence
-+(30-40)% to Cold Resistance
++75% to Cold Resistance
 Gain Cold Thorns Damage equal to (10-18)% of your maximum Mana
 ]],[[
 The Mutable Star
@@ -656,9 +653,9 @@ League: Dawn of the Hunt
 (100-150)% increased Armour and Energy Shield
 (50-100)% increased Energy Shield Recharge Rate
 (25-35) Life Regeneration per second
+(30-50)% reduced Duration of Bleeding on You
 (30-50)% reduced Ignite Duration on you
 Defend against Hits as though you had 1% more Armour per 1% current Energy Shield
-(30-50)% reduced Duration of Bleeding on You
 ]],[[
 Sacrosanctum
 Corvus Mantle
@@ -726,10 +723,10 @@ Gain (30-50)% of Maximum Mana as Armour
 [[
 Apron of Emiran
 Hermit Garb
-(30-50)% increased Evasion and Energy Shield
+(100-150)% increased Evasion and Energy Shield
 +(10-20) to Dexterity
-Bleeding you inflict is Aggravated
 (40-60)% reduced Duration of Bleeding on You
+Bleeding you inflict is Aggravated
 ]],[[
 Cospri's Will
 Assassin Garb
@@ -749,7 +746,7 @@ Variant: Pre 0.1.1
 Variant: Current
 {variant:1}(60-100)% increased Evasion and Energy Shield
 {variant:2}(150-200)% increased Evasion and Energy Shield
-+(10-20)% to Lightning Resistance
++(20-30)% to Lightning Resistance
 20% less Damage taken if you have not been Hit Recently
 100% increased Evasion Rating if you have been Hit Recently
 ]],[[
@@ -758,9 +755,9 @@ Primal Markings
 League: Runes of Aldur
 Implicits: 1
 Grants Skill: Level (1-20) Spirit Vessel
-+(70-100) to Deflection Rating per 50 missing Energy Shield
-(200-300)% increased Evasion and Energy Shield
+(150-200)% increased Evasion and Energy Shield
 +(20-30) to Dexterity
++(70-100) to Deflection Rating per 50 missing Energy Shield
 Companions have (30-50)% increased maximum Life
 (10-15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you
 ]],[[
@@ -768,7 +765,7 @@ Gloomform
 Waxed Jacket
 Variant: Pre 0.1.1
 Variant: Current
-(100-150)% increased Evasion Rating
+(100-150)% increased Evasion and Energy Shield
 +(10-20) to Dexterity
 {variant:2}+(10-20)% to Fire Resistance
 20% reduced Light Radius
@@ -801,7 +798,7 @@ The Effect of Chill on you is reversed
 Zerphi's Serape
 Scalper's Jacket
 League: Dawn of the Hunt
-(60-80)% increased Evasion and Energy Shield
+(210-270)% increased Evasion and Energy Shield
 +(40-60) to maximum Mana
 50% increased Attribute Requirements
 (-30-30)% reduced Life Regeneration rate
@@ -852,6 +849,9 @@ Variant: Current
 Sockets: S S S S
 {variant:28}(200-300)% increased Armour, Evasion and Energy Shield
 {variant:29}(300-400)% increased Armour, Evasion and Energy Shield
+{variant:1}+10 to Spirit per Socket filled
+{variant:2}+(6-10) to Spirit per Socket filled
+{variant:3}+(10-14) to Spirit per Socket filled
 {variant:18}+(4-6) to all Attributes per Socket filled
 {variant:19}+(5-7) to all Attributes per Socket filled
 {variant:17}5% increased Attributes per Socket filled
@@ -874,9 +874,6 @@ Sockets: S S S S
 {variant:14}+10% to all Elemental Resistances per Socket filled
 {variant:15}+(5-7)% to all Elemental Resistances per Socket filled
 {variant:16}+(8-10)% to all Elemental Resistances per Socket filled
-{variant:1}+10 to Spirit per Socket filled
-{variant:2}+(6-10) to Spirit per Socket filled
-{variant:3}+(10-14) to Spirit per Socket filled
 {variant:22}+(40-60) to Stun Threshold per Socket filled
 {variant:23}+(70-90) to Stun Threshold per Socket filled
 ]],[[

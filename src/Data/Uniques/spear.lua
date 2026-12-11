@@ -48,9 +48,9 @@ Implicits: 3
 Grants Skill: Spear Throw
 Grants Skill: Level (1-20) Righteous Descent
 25% increased Melee Strike Range with this weapon
-(150-250)% increased Physical Damage
+(100-150)% increased Physical Damage
 Adds 1 to (200-300) Lightning Damage
-+(5-8)% to Critical Hit Chance
++(3-7)% to Critical Hit Chance
 Life Leech recovers based on your Lightning damage as well as Physical damage
 Create a Fragment of Divinity in your Presence every 4 seconds
 ]],[[
@@ -62,7 +62,7 @@ Grants Skill: Spear Throw
 Bleeding you inflict deals Damage (10-20)% faster
 Adds (14-26) to (27-32) Physical Damage
 Adds (33-41) to (47-53) Fire Damage
-(15-25)% chance to cause Bleeding on Hit
+(15-25)% chance to inflict Bleeding on Hit
 Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target
 (25-40)% chance to Aggravate Bleeding on Hit
 ]],[[
@@ -76,7 +76,7 @@ Grants Skill: Spear Throw
 Adds (2-3) to (6-8) Physical Damage
 {variant:2}Deal no Elemental Damage
 20% increased Melee Strike Range with this weapon
-Any number of Poisons from this Weapon can affect a target at the same time
+Poison inflicted with this weapon is Necrotic
 Always Poison on Hit with this weapon
 ]],[[
 Skysliver
@@ -115,7 +115,7 @@ Implicits: 1
 Grants Skill: Spear Throw
 Adds (14-18) to (30-36) Physical Damage
 {variant:1}+(10-20)% to Critical Hit Chance
-{variant:2}+(5-8)% to Critical Hit Chance
+{variant:2}+(4-6)% to Critical Hit Chance
 +(15-25) to Intelligence
 Bifurcates Critical Hits
 10% of Skill Mana Costs Converted to Life Costs

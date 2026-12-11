@@ -49,7 +49,7 @@ Crushes Enemies on Hit
 -(300-200) to Accuracy Rating
 35% reduced Attack Speed
 Causes (40-60)% increased Stun Buildup
-Heavy Stuns Enemies that are on Full Life
+Heavy Stuns targets with Opening Blows
 ]],[[
 Mjölner
 Torment Club
@@ -72,7 +72,7 @@ League: Dawn of the Hunt
 Adds (39-48) to (69-79) Physical Damage
 +(20-30)% to Critical Damage Bonus
 Adds (25-36) to (44-55) Chaos damage
-Attacks consume an Endurance Charge to Critically Hit
+Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit
 Take 100 Chaos damage per second per Endurance Charge
 ]],[[
 Olrovasara
@@ -149,7 +149,7 @@ Variant: Current
 {variant:2}Adds (4-6) to (8-10) Fire Damage
 {variant:2}+(10-20) to Strength
 {variant:2}+(20-30)% to Fire Resistance
-Hits Break (30-50) Armour
+Breaks (30-50) Armour on Hit
 Inflicts Elemental Exposure when this Weapon Fully Breaks Armour
 ]],
 -- Weapon: Two Handed Mace
@@ -185,7 +185,7 @@ Implicits: 1
 Strikes deal Splash Damage
 Adds (25-35) to (40-50) Physical Damage
 Leeches 10% of Physical Damage as Life
-(10-20)% chance to cause Bleeding on Hit
+(10-20)% chance to inflict Bleeding on Hit
 All Attacks count as Empowered Attacks
 Cannot use Warcries
 ]],[[
@@ -252,7 +252,7 @@ Skills which Empower an Attack have (10-20)% chance to not count that Attack
 Tidebreaker
 Pointed Maul
 League: Dawn of the Hunt
-(120-150)% increased Physical Damage
+(140-180)% increased Physical Damage
 +(2-3) to Level of all Melee Skills
 +(20-30) to Intelligence
 Causes (150-200)% increased Stun Buildup
