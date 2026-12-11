@@ -85,6 +85,15 @@ statMap = {
 #mods
 #skillEnd
 
+#skill BonespearFieldPlayer
+#set BonespearFieldPlayer
+#flags attack area melee duration
+#mods
+#set BonespearFieldHazardPlayer
+#flags attack area melee
+#mods
+#skillEnd
+
 #skill CombatFrenzyPlayer
 #set CombatFrenzyPlayer
 #flags buff
@@ -159,6 +168,21 @@ statMap = {
 		-- Display only
 	},
 },
+#mods
+#skillEnd
+
+#skill ElementalSiphonPlayer
+#set ElementalSiphonPlayer
+#flags attack melee duration
+#mods
+#set ElementalSiphonColdPlayer
+#flags attack area melee
+#mods
+#set ElementalSiphonFirePlayer
+#flags attack area melee
+#mods
+#set ElementalSiphonLightningPlayer
+#flags attack area melee
 #mods
 #skillEnd
 
@@ -462,6 +486,18 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SerpentBearerPlayer
+#set SerpentBearerPlayer
+#flags
+#mods
+#skillEnd
+
+#skill SerpentBearerNovaPlayer
+#set SerpentBearerNovaPlayer
+#flags area
+#mods
+#skillEnd
+
 #from item
 #skill ShatteringSpitePlayer
 #set ShatteringSpitePlayer
@@ -633,6 +669,12 @@ statMap = {
 #mods
 #set ToxicDomainPustuleExplosion
 #flags attack area duration
+#mods
+#skillEnd
+
+#skill ToxicDomainPustulePlayer
+#set ToxicDomainPustulePlayer
+#flags area
 #mods
 #skillEnd
 

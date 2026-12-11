@@ -10,8 +10,86 @@ return function(skills, mod, flag, skill)
 #mods
 #skillEnd
 
+#skill SupportElementalPenetrationPlayer
+#set SupportElementalPenetrationPlayer
+#mods
+#skillEnd
+
+#skill SupportEnergyBarrierPlayer
+#set SupportEnergyBarrierPlayer
+#mods
+#skillEnd
+
+#skill SupportCrazedMinionsTwoPlayer
+#set SupportCrazedMinionsTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportColdInhibitionPlayer
+#set SupportColdInhibitionPlayer
+#mods
+#skillEnd
+
+#skill SupportEmpoweredSparksPlayerTwo
+#set SupportEmpoweredSparksPlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredEmpoweredSparkPlayerTwo
+#set TriggeredEmpoweredSparkPlayerTwo
+#flags projectile duration
+#mods
+#skillEnd
+
+#skill SupportAdditionalRemnantPlayer
+#set SupportAdditionalRemnantPlayer
+#mods
+#skillEnd
+
+#skill SupportAdditionalRemnantTwoPlayer
+#set SupportAdditionalRemnantTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportAtmosphericManaPlayer
+#set SupportAtmosphericManaPlayer
+#mods
+#skillEnd
+
+#skill SupportDecayPlayer
+#set SupportDecayPlayer
+#mods
+#skillEnd
+
+#skill SupportBeguilingShadesPlayer
+#set SupportBeguilingShadesPlayer
+#mods
+#skillEnd
+
+#skill SupportBoneSpirePlayer
+#set SupportBoneSpirePlayer
+#mods
+#skillEnd
+
+#skill TriggeredBoneSpirePlayer
+#set TriggeredBoneSpirePlayer
+#flags area
+#mods
+#skillEnd
+
+#skill SupportCalculatedTrapsPlayer
+#set SupportCalculatedTrapsPlayer
+#mods
+#skillEnd
+
 #skill SupportExplosiveGrowthPlayerTwo
 #set SupportExplosiveGrowthPlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveGrowthAttackPlayerTwo
+#set TriggeredExplosiveGrowthAttackPlayerTwo
+#flags nonWeaponAttack
 #mods
 #skillEnd
 
@@ -23,6 +101,12 @@ return function(skills, mod, flag, skill)
 
 #skill SupportExplosiveGrowthPlayer
 #set SupportExplosiveGrowthPlayer
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveGrowthAttackPlayer
+#set TriggeredExplosiveGrowthAttackPlayer
+#flags nonWeaponAttack
 #mods
 #skillEnd
 
@@ -265,6 +349,21 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredCatalysingDischargeAttackPlayer
+#set TriggeredCatalysingDischargeAttackPlayer
+#flags nonWeaponAttack area
+#mods
+#set TriggeredCatalysingDischargeFireAttackPlayer
+#flags nonWeaponAttack
+#mods
+#set TriggeredCatalysingDischargeLightningAttackPlayer
+#flags nonWeaponAttack
+#mods
+#set TriggeredCatalysingDischargeColdAttackPlayer
+#flags nonWeaponAttack
+#mods
+#skillEnd
+
 #skill TriggeredCatalysingDischargePlayer
 #set TriggeredCatalysingDischargePlayer
 #flags
@@ -421,6 +520,12 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredDeadlyCurrentAttackPlayer
+#set TriggeredDeadlyCurrentAttackPlayer
+#flags nonWeaponAttack projectile chaining
+#mods
+#skillEnd
+
 #skill TriggeredDeadlyCurrentPlayer
 #set TriggeredDeadlyCurrentPlayer
 #flags
@@ -521,6 +626,65 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportFrozenVortexPlayer
+#set SupportFrozenVortexPlayer
+#mods
+#skillEnd
+
+#skill TriggeredFrozenVortexPlayer
+#set TriggeredFrozenVortexPlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill SupportHinderPlayer
+#set SupportHinderPlayer
+#mods
+#skillEnd
+
+#skill SupportHoarfrostPlayer
+#set SupportHoarfrostPlayer
+#mods
+#skillEnd
+
+#skill TriggeredHoarfrostPlayer
+#set TriggeredHoarfrostPlayer
+#flags spell
+#mods
+#skillEnd
+
+#skill SupportInfusionInhibitionPlayer
+#set SupportInfusionInhibitionPlayer
+#mods
+#skillEnd
+
+#skill SupportGroundingRodPlayer
+#set SupportGroundingRodPlayer
+#mods
+#skillEnd
+
+#skill TriggeredLightningBurstPlayer
+#set TriggeredLightningBurstPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportImpendingDoomTwoPlayer
+#set SupportImpendingDoomTwoPlayer
+#mods
+#skillEnd
+
+#skill DoomBlastPlayerTwo
+#set DoomBlastPlayerTwo
+#flags spell area
+#mods
+#skillEnd
+
+#skill SupportGrowingStormsPlayer
+#set SupportGrowingStormsPlayer
+#mods
+#skillEnd
+
 #skill SupportLastingFrostPlayer
 #set SupportLastingFrostPlayer
 #mods
@@ -592,8 +756,133 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportManaFlareTwoPlayer
+#set SupportManaFlareTwoPlayer
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareTwoPlayer
+#set TriggeredManaFlareTwoPlayer
+#flags area
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareTwoAttackPlayer
+#set TriggeredManaFlareTwoAttackPlayer
+#flags nonWeaponAttack area
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportPotentialPlayer
+#set SupportPotentialPlayer
+#mods
+#skillEnd
+
+#skill SupportRimePlayer
+#set SupportRimePlayer
+#mods
+#skillEnd
+
+#skill SupportLunarBombardmentPlayer
+#set SupportLunarBombardmentPlayer
+#mods
+#skillEnd
+
+#skill TriggeredLunarBombardmentPlayer
+#set TriggeredLunarBombardmentPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportPinnedPlayer
+#set SupportPinnedPlayer
+#mods
+#skillEnd
+
+#skill SupportReprievePlayer
+#set SupportReprievePlayer
+#mods
+#skillEnd
+
+#skill TriggeredReprievePlayer
+#set TriggeredReprievePlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill SupportPuppetMasterPlayer
+#set SupportPuppetMasterPlayer
+#mods
+#skillEnd
+
+#skill SupportPuppetMasterTwoPlayer
+#set SupportPuppetMasterTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportLundarasGalePlayer
+#set SupportLundarasGalePlayer
+#mods
+#skillEnd
+
+#skill TriggeredLundarasGalePlayer
+#set TriggeredLundarasGalePlayer
+#flags projectile area duration
+statMap = {
+	["twister_gain_%_elemental_damage_of_corresponding_type"] = {
+		mod("SkillDamageGainAsCold", "BASE", nil, 0, 0, { type = "Condition", var = "TwisterCold"}),
+		mod("SkillDamageGainAsFire", "BASE", nil, 0, 0, { type = "Condition", var = "TwisterFire"}),
+		mod("SkillDamageGainAsLightning", "BASE", nil, 0, 0, { type = "Condition", var = "TwisterLightning"}),
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportProlongedElectrocutionPlayer
+#set SupportProlongedElectrocutionPlayer
+#mods
+#skillEnd
+
+#skill SupportResilientShadesPlayer
+#set SupportResilientShadesPlayer
+#mods
+#skillEnd
+
+#skill SupportResilientShadesPlayerTwo
+#set SupportResilientShadesPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportSevirasMalicePlayer
+#set SupportSevirasMalicePlayer
+#mods
+#skillEnd
+
 #skill SupportShockingRiftPlayer
 #set SupportShockingRiftPlayer
+#mods
+#skillEnd
+
+#skill TriggeredShockingRiftAttackPlayer
+#set TriggeredShockingRiftAttackPlayer
+#flags nonWeaponAttack
+#mods
+#set TriggeredShockingRiftFinalPulseAttackPlayer
+#flags nonWeaponAttack
 #mods
 #skillEnd
 
@@ -842,6 +1131,60 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportSoulbreakerPlayer
+#set SupportSoulbreakerPlayer
+#mods
+#skillEnd
+
+#skill TriggeredSoulbreakerPlayer
+#set TriggeredSoulbreakerPlayer
+#flags
+#mods
+#skillEnd
+
+#skill SupportUnbendingPlayer
+#set SupportUnbendingPlayer
+#mods
+#skillEnd
+
+#skill SupportVolatilePowerPlayer
+#set SupportVolatilePowerPlayer
+#mods
+#skillEnd
+
+#skill SupportSplinteringIcePlayer
+#set SupportSplinteringIcePlayer
+#mods
+#skillEnd
+
+#skill TriggeredSupportSplinteringIceIceFragmentSpellPlayer
+#set TriggeredSupportSplinteringIceIceFragmentSpellPlayer
+#flags projectile area
+#mods
+#skillEnd
+
+#skill TriggeredSupportSplinteringIceIceFragmentAttackPlayer
+#set TriggeredSupportSplinteringIceIceFragmentAttackPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportVolatileShadesPlayer
+#set SupportVolatileShadesPlayer
+#mods
+#skillEnd
+
+#skill TriggeredVolatileShadesExplosionPlayer
+#set TriggeredVolatileShadesExplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportSkitterbotsPlayer
+#set SupportSkitterbotsPlayer
+#mods
+#skillEnd
+
 #skill SupportWallFortressPlayer
 #set SupportWallFortressPlayer
 statMap = {
@@ -1002,6 +1345,17 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportWastingHexPlayer
+#set SupportWastingHexPlayer
+#mods
+#skillEnd
+
+#skill TriggeredWastingHexPlayer
+#set TriggeredWastingHexPlayer
+#flags duration
+#mods
+#skillEnd
+
 #skill ViciousHexSupportPlayer
 #set ViciousHexSupportPlayer
 #mods
@@ -1098,6 +1452,50 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredLivingLightningAttackPlayer
+#set TriggeredLivingLightningAttackPlayer
+#flags duration
+statMap = {
+	["living_lightning_maximum_number_of_attacks"] = {
+	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
+	},
+},
+#mods
+#skillEnd
+
+#skill LivingLightningZapAttack
+#set LivingLightningZapAttack
+#flags attack melee chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
+	},
+},
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningSpellPlayer
+#set TriggeredLivingLightningSpellPlayer
+#flags duration
+statMap = {
+	["living_lightning_maximum_number_of_attacks"] = {
+	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
+	},
+},
+#mods
+#skillEnd
+
+#skill LivingLightningZapSpell
+#set LivingLightningZapSpell
+#flags chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
+	},
+},
+#mods
+#skillEnd
+
 #minionList LivingLightning
 #skill TriggeredLivingLightningPlayer
 #set TriggeredLivingLightningPlayer
@@ -1115,6 +1513,50 @@ statMap = {
 
 #skill SupportLivingLightningPlayerTwo
 #set SupportLivingLightningPlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningAttackPlayerTwo
+#set TriggeredLivingLightningAttackPlayerTwo
+#flags duration
+statMap = {
+	["living_lightning_maximum_number_of_attacks"] = {
+	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
+	},
+},
+#mods
+#skillEnd
+
+#skill LivingLightningZapAttackTwo
+#set LivingLightningZapAttackTwo
+#flags attack melee chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
+	},
+},
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningSpellPlayerTwo
+#set TriggeredLivingLightningSpellPlayerTwo
+#flags duration
+statMap = {
+	["living_lightning_maximum_number_of_attacks"] = {
+	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
+	},
+},
+#mods
+#skillEnd
+
+#skill LivingLightningZapSpellTwo
+#set LivingLightningZapSpellTwo
+#flags chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
+	},
+},
 #mods
 #skillEnd
 
@@ -1173,6 +1615,19 @@ statMap = {
 
 #skill SupportManaFlarePlayer
 #set SupportManaFlarePlayer
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareAttackPlayer
+#set TriggeredManaFlareAttackPlayer
+#flags nonWeaponAttack area
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
 #mods
 #skillEnd
 
@@ -1464,6 +1919,12 @@ statMap = {
 
 #skill SupportStaticShocksPlayer
 #set SupportStaticShocksPlayer
+#mods
+#skillEnd
+
+#skill TriggeredStaticShocksAttackPlayer
+#set TriggeredStaticShocksAttackPlayer
+#flags nonWeaponAttack duration
 #mods
 #skillEnd
 

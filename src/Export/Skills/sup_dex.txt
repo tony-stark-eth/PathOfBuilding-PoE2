@@ -14,6 +14,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportAdhesiveGrenadesPlayerThree
+#set SupportAdhesiveGrenadesPlayerThree
+#mods
+#skillEnd
+
 #skill SupportAdhesiveGrenadesPlayerTwo
 #set SupportAdhesiveGrenadesPlayerTwo
 statMap = {
@@ -113,6 +118,20 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportBladeEruptionPlayer
+#set SupportBladeEruptionPlayer
+#mods
+#skillEnd
+
+#skill TriggeredBladePillarOnHitPlayer
+#set TriggeredBladePillarOnHitPlayer
+#flags attack area melee duration
+#mods
+#set TriggeredBladePillarZapPlayer
+#flags attack melee
+#mods
+#skillEnd
+
 #skill SupportBlindPlayer
 #set SupportBlindPlayer
 #mods
@@ -133,6 +152,11 @@ statMap = {
 		mod("CritChance", "MORE", nil, 0, 0, { type = "ActorCondition", actor = "enemy", var = "Blinded" } ),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportBloodCoatingPlayer
+#set SupportBloodCoatingPlayer
 #mods
 #skillEnd
 
@@ -200,6 +224,11 @@ statMap = {
 		mod("Damage", "MORE", nil, ModFlag.Hit),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportChainReactionPlayer
+#set SupportChainReactionPlayer
 #mods
 #skillEnd
 
@@ -271,6 +300,23 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportCloudOfVipersPlayer
+#set SupportCloudOfVipersPlayer
+#mods
+#skillEnd
+
+#skill CloudOfVipersAttackPlayer
+#set CloudOfVipersAttackPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill CloudOfVipersSpellPlayer
+#set CloudOfVipersSpellPlayer
+#flags area
+#mods
+#skillEnd
+
 #skill SupportComboFinisherPlayer
 #set SupportComboFinisherPlayer
 #mods
@@ -294,6 +340,11 @@ statMap = {
 		mod("EnemyElectrocuteBuildup", "MORE", nil, 0, 0, { type = "Condition", var = "Electrocuted" }),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportConcealPlayer
+#set SupportConcealPlayer
 #mods
 #skillEnd
 
@@ -347,8 +398,23 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportDazedBreakPlayer
+#set SupportDazedBreakPlayer
+#mods
+#skillEnd
+
+#skill SupportDarkTorturePlayer
+#set SupportDarkTorturePlayer
+#mods
+#skillEnd
+
 #skill SupportDazePlayer
 #set SupportDazePlayer
+#mods
+#skillEnd
+
+#skill SupportDazzlePlayer
+#set SupportDazzlePlayer
 #mods
 #skillEnd
 
@@ -388,6 +454,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportDeatheaterPlayer
+#set SupportDeatheaterPlayer
+#mods
+#skillEnd
+
 #skill SupportDelayedGratificationPlayer
 #set SupportDelayedGratificationPlayer
 #mods
@@ -413,6 +484,164 @@ statMap = {
 		mod("Damage", "MORE", nil),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportIncreaseLimitPlayerThree
+#set SupportIncreaseLimitPlayerThree
+#mods
+#skillEnd
+
+#skill SupportLeveragePlayer
+#set SupportLeveragePlayer
+#mods
+#skillEnd
+
+#skill SupportFlowPlayer
+#set SupportFlowPlayer
+#mods
+#skillEnd
+
+#skill SupportExcoriatePlayer
+#set SupportExcoriatePlayer
+#mods
+#skillEnd
+
+#skill SupportHobblePlayer
+#set SupportHobblePlayer
+#mods
+#skillEnd
+
+#skill SupportOutmaneuverPlayer
+#set SupportOutmaneuverPlayer
+#mods
+#skillEnd
+
+#skill SupportLightningInhibitionPlayer
+#set SupportLightningInhibitionPlayer
+#mods
+#skillEnd
+
+#skill SupportParryArmourBreakPlayer
+#set SupportParryArmourBreakPlayer
+#mods
+#skillEnd
+
+#skill SupportOverchannelPlayer
+#set SupportOverchannelPlayer
+#mods
+#skillEnd
+
+#skill TriggeredOverchannelPlayer
+#set TriggeredOverchannelPlayer
+#flags
+#mods
+#skillEnd
+
+#skill SupportImpalingBladePlayer
+#set SupportImpalingBladePlayer
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayer
+#set TriggeredImpalingBladePlayer
+#flags attack area melee
+#mods
+#skillEnd
+
+#skill SupportDurabilityTwoPlayer
+#set SupportDurabilityTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportHyrrisDrawPlayer
+#set SupportHyrrisDrawPlayer
+statMap = {
+	["support_scattershot_skill_speed_+%_final"] = {
+		mod("Speed", "MORE", nil),
+		mod("WarcrySpeed", "MORE", nil, 0, KeywordFlag.Warcry),
+		mod("TotemPlacementSpeed", "MORE", nil),
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportOverchargeTwoPlayer
+#set SupportOverchargeTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportDismemberPlayer
+#set SupportDismemberPlayer
+#mods
+#skillEnd
+
+#skill TriggeredSupportDismemberPlayer
+#set TriggeredSupportDismemberPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportDismemberPlayerTwo
+#set SupportDismemberPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportGalvanisingBladesPlayer
+#set SupportGalvanisingBladesPlayer
+#mods
+#skillEnd
+
+#skill SupportGalvanisingBladesPlayerTwo
+#set SupportGalvanisingBladesPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportImpalingBladePlayerTwo
+#set SupportImpalingBladePlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayerTwo
+#set TriggeredImpalingBladePlayerTwo
+#flags attack area melee
+#mods
+#skillEnd
+
+#skill SupportImpalingBladePlayerThree
+#set SupportImpalingBladePlayerThree
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayerThree
+#set TriggeredImpalingBladePlayerThree
+#flags attack area melee
+#mods
+#skillEnd
+
+#skill SupportExcisionPlayer
+#set SupportExcisionPlayer
+#mods
+#skillEnd
+
+#skill SupportExplosiveRetreatPlayer
+#set SupportExplosiveRetreatPlayer
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveRetreatPlayer
+#set TriggeredExplosiveRetreatPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportMultiTrapPlayer
+#set SupportMultiTrapPlayer
+#mods
+#skillEnd
+
+#skill SupportFrenzyOnDismemberPlayer
+#set SupportFrenzyOnDismemberPlayer
 #mods
 #skillEnd
 
@@ -882,6 +1111,17 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportPoisonSporesPlayer
+#set SupportPoisonSporesPlayer
+#mods
+#skillEnd
+
+#skill TriggeredPoisonSporesPustulePlayer
+#set TriggeredPoisonSporesPustulePlayer
+#flags area
+#mods
+#skillEnd
+
 #skill SupportPracticedComboPlayer
 #set SupportPracticedComboPlayer
 #mods
@@ -1001,6 +1241,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportQuenchPlayer
+#set SupportQuenchPlayer
+#mods
+#skillEnd
+
 #skill SupportRakiatasFlowPlayer
 #set SupportRakiatasFlowPlayer
 #mods
@@ -1085,6 +1330,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportRicochetPlayerThree
+#set SupportRicochetPlayerThree
+#mods
+#skillEnd
+
 #skill SupportRicochetPlayerTwo
 #set SupportRicochetPlayerTwo
 #mods
@@ -1114,6 +1364,16 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportSandstormPlayer
+#set SupportSandstormPlayer
+#mods
+#skillEnd
+
+#skill SupportSandCoatedPlayer
+#set SupportSandCoatedPlayer
+#mods
+#skillEnd
+
 #skill SupportSecondWindPlayer
 #set SupportSecondWindPlayer
 #mods
@@ -1126,6 +1386,16 @@ statMap = {
 
 #skill SupportSecondWindPlayerThree
 #set SupportSecondWindPlayerThree
+#mods
+#skillEnd
+
+#skill SupportSharpenedBladesPlayer
+#set SupportSharpenedBladesPlayer
+#mods
+#skillEnd
+
+#skill SupportSevirasHungerPlayer
+#set SupportSevirasHungerPlayer
 #mods
 #skillEnd
 
@@ -1144,6 +1414,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportSittingDuckPlayer
+#set SupportSittingDuckPlayer
+#mods
+#skillEnd
+
 #skill SupportSlowPotencyPlayer
 #set SupportSlowPotencyPlayer
 #mods
@@ -1151,6 +1426,16 @@ statMap = {
 
 #skill SupportManaOnCullPlayer
 #set SupportManaOnCullPlayer
+#mods
+#skillEnd
+
+#skill SupportSpectralTwinshotPlayer
+#set SupportSpectralTwinshotPlayer
+#mods
+#skillEnd
+
+#skill SupportSpectralStaggershotPlayer
+#set SupportSpectralStaggershotPlayer
 #mods
 #skillEnd
 
@@ -1233,6 +1518,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportTumultPlayer
+#set SupportTumultPlayer
+#mods
+#skillEnd
+
 #skill SupportUnerringPowerPlayer
 #set SupportUnerringPowerPlayer
 statMap = {
@@ -1248,6 +1538,16 @@ statMap = {
 
 #skill SupportUntouchablePlayer
 #set SupportUntouchablePlayer
+#mods
+#skillEnd
+
+#skill SupportVampirismPlayer
+#set SupportVampirismPlayer
+#mods
+#skillEnd
+
+#skill SupportViridisLeadPlayer
+#set SupportViridisLeadPlayer
 #mods
 #skillEnd
 
@@ -1273,6 +1573,16 @@ statMap = {
 
 #skill KnockbackWavePlayer
 #set KnockbackWavePlayer
+#mods
+#skillEnd
+
+#skill SupportWindBladesPlayer
+#set SupportWindBladesPlayer
+#mods
+#skillEnd
+
+#skill SupportWideStancePlayer
+#set SupportWideStancePlayer
 #mods
 #skillEnd
 

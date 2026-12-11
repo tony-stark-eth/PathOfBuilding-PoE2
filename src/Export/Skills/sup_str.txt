@@ -5,8 +5,23 @@
 --
 return function(skills, mod, flag, skill)
 ---@cast mod SkillModFunction
+#skill ProlongedDurationSupportPlayerThree
+#set ProlongedDurationSupportPlayerThree
+statMap = {
+	["support_more_duration_skill_effect_duration_+%_final"] = {
+		mod("Duration", "MORE", nil),
+	},
+},
+#mods
+#skillEnd
+
 #skill SupportAftershockChancePlayer
 #set SupportAftershockChancePlayer
+#mods
+#skillEnd
+
+#skill SupportAftershockChancePlayerThree
+#set SupportAftershockChancePlayerThree
 #mods
 #skillEnd
 
@@ -20,6 +35,11 @@ return function(skills, mod, flag, skill)
 #mods
 #skillEnd
 
+#skill SupportAncestralAdvantagePlayer
+#set SupportAncestralAdvantagePlayer
+#mods
+#skillEnd
+
 #skill SupportAncestralAidPlayer
 #set SupportAncestralAidPlayer
 #mods
@@ -30,8 +50,18 @@ return function(skills, mod, flag, skill)
 #mods
 #skillEnd
 
+#skill SupportAncestralCallPlayerThree
+#set SupportAncestralCallPlayerThree
+#mods
+#skillEnd
+
 #skill SupportAncestralCallPlayerTwo
 #set SupportAncestralCallPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportAncestralInfernoPlayer
+#set SupportAncestralInfernoPlayer
 #mods
 #skillEnd
 
@@ -75,8 +105,25 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredArmourExplosionPlayer
+#set TriggeredArmourExplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
 #skill ArmourExplosionPlayer Armour Explosion
 #set ArmourExplosion
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportArmourImplosionPlayer
+#set SupportArmourImplosionPlayer
+#mods
+#skillEnd
+
+#skill TriggeredArmourImplosionPlayer
+#set TriggeredArmourImplosionPlayer
 #flags attack area
 #mods
 #skillEnd
@@ -283,6 +330,25 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportBloodRagePlayer
+#set SupportBloodRagePlayer
+#mods
+#skillEnd
+
+#skill SupportBloodNovaPlayer
+#set SupportGemBloodNovaPlayer
+#mods
+#skillEnd
+
+#skill TriggeredBloodNovaPlayer
+#set TriggeredBloodNovaPlayer
+#flags nonWeaponAttack area
+#mods
+#set TriggeredBloodNovaGroundPlayer
+#flags nonWeaponAttack duration
+#mods
+#skillEnd
+
 #skill SupportBrambleslamPlayer
 #set SupportBrambleslamPlayer
 #mods
@@ -301,6 +367,11 @@ statMap = {
 
 #skill SupportBranchingFissuresPlayerTwo
 #set SupportBranchingFissuresPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportBreakingPinPlayer
+#set SupportBreakingPinPlayer
 #mods
 #skillEnd
 
@@ -405,6 +476,11 @@ statMap = {
 		mod("Duration", "MORE", nil),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportCombustionPlayer
+#set SupportCombustionPlayer
 #mods
 #skillEnd
 
@@ -528,6 +604,24 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportDeadlyIgnitesPlayerThree
+#set SupportDeadlyIgnitesPlayerThree
+statMap = {
+	["support_stronger_ignites_hit_damage_+%_final"] = {
+		mod("Damage", "MORE", nil, ModFlag.Hit),
+	},
+	["support_stronger_ignites_ignite_effect_+%_final"] = {
+		mod("AilmentMagnitude", "MORE", nil, 0, KeywordFlag.Ignite),
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportDazingCryPlayer
+#set SupportDazingCryPlayer
+#mods
+#skillEnd
+
 #skill SupportDeadlyResolvePlayer
 #set SupportDeadlyResolvePlayer
 #mods
@@ -542,6 +636,11 @@ statMap = {
 	},
 },
 #baseMod mod("Damage", "MORE", 1, 0, 0, { type = "PerStat", stat = "Armour", divVar = "DamagePerArmour", limit = 200, limitTotal = true })
+#mods
+#skillEnd
+
+#skill SupportDeathsFuryPlayer
+#set SupportDeathsFuryPlayer
 #mods
 #skillEnd
 
@@ -571,6 +670,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportDefensiveStancePlayer
+#set SupportDefensiveStancePlayer
+#mods
+#skillEnd
+
 #skill SupportDefyPlayer
 #set SupportDefyPlayer
 #mods
@@ -578,6 +682,16 @@ statMap = {
 
 #skill SupportDefyPlayerTwo
 #set SupportDefyPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportDevastatePlayer
+#set SupportDevastatePlayer
+#mods
+#skillEnd
+
+#skill SupportDesperationPlayer
+#set SupportDesperationPlayer
 #mods
 #skillEnd
 
@@ -698,6 +812,62 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportEnduranceChargeOnArmourBreak
+#set SupportEnduranceChargeOnArmourBreak
+#mods
+#skillEnd
+
+#skill SupportEmpoweredDamagePlayer
+#set SupportEmpoweredDamagePlayer
+#mods
+#skillEnd
+
+#skill SupportGreatwoodPlayerTwo
+#set SupportGreatwoodPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportFirstBloodPlayer
+#set SupportFirstBloodPlayer
+#mods
+#skillEnd
+
+#skill SupportFireInhibitionPlayer
+#set SupportFireInhibitionPlayer
+#mods
+#skillEnd
+
+#skill SupportErodingSandsPlayer
+#set SupportErodingSandsPlayer
+#mods
+#skillEnd
+
+#skill SupportGloryOnKillPlayer
+#set SupportGloryOnKillPlayer
+#mods
+#skillEnd
+
+#skill SupportGougePlayer
+#set SupportGougePlayer
+#mods
+#skillEnd
+
+#skill TriggeredSupportGougePlayer
+#set TriggeredSupportGougePlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportEscalatingTotemsPlayer
+#set SupportEscalatingTotemsPlayer
+#mods
+#skillEnd
+
+#skill SupportFontofAngerPlayer
+#set SupportFontofAngerPlayer
+#mods
+#skillEnd
+
 #skill SupportHeavyStunEndurancePlayerOne
 #set SupportHeavyStunEndurancePlayerOne
 #mods
@@ -791,6 +961,12 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredFanTheFlamesSpellPlayer
+#set TriggeredFanTheFlamesSpellPlayer
+#flags area
+#mods
+#skillEnd
+
 #skill TriggeredFanTheFlamesPlayer
 #set TriggeredFanTheFlamesPlayer
 #flags nonWeaponAttack area
@@ -799,6 +975,12 @@ statMap = {
 
 #skill SupportFanTheFlamesPlayerTwo
 #set SupportFanTheFlamesPlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredFanTheFlamesSpellPlayerTwo
+#set TriggeredFanTheFlamesSpellPlayerTwo
+#flags area
 #mods
 #skillEnd
 
@@ -923,6 +1105,27 @@ statMap = {
 		mod("TotemLife", "MORE", nil),
 	},
 },
+#mods
+#skillEnd
+
+#skill SupportMeginordsPridePlayer
+#set SupportMeginordsPridePlayer
+#mods
+#skillEnd
+
+#skill SupportJaggedGroundThreePlayer
+#set SupportJaggedGroundThreePlayer
+#mods
+#skillEnd
+
+#skill SupportInfernalEmpowermentPlayer
+#set SupportInfernalEmpowermentPlayer
+#mods
+#skillEnd
+
+#skill TriggeredInfernalEmpowermentExplosionPlayer
+#set TriggeredInfernalEmpowermentExplosionPlayer
+#flags attack area
 #mods
 #skillEnd
 
@@ -1212,6 +1415,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportNgamahusFirePlayer
+#set SupportNgamahusFirePlayer
+#mods
+#skillEnd
+
 #skill SupportOpeningMovePlayer
 #set SupportOpeningMovePlayer
 #mods
@@ -1238,6 +1446,21 @@ statMap = {
 #baseMod flag("dotIsCorruptingBlood")
 #baseMod mod("Multiplier:CorruptingCryMaxStages", "BASE", 10)
 #baseMod mod("Damage", "MORE", 100, 0, KeywordFlag.PhysicalDot, { type = "Multiplier", var = "CorruptingCryStageAfterFirst", limit = 9})
+#mods
+#skillEnd
+
+#skill SupportOverpoweringFuryPlayer
+#set SupportOverpoweringFuryPlayer
+#mods
+#skillEnd
+
+#skill SupportOpenWoundPlayer
+#set SupportOpenWoundPlayer
+#mods
+#skillEnd
+
+#skill SupportOpenWoundPlayerTwo
+#set SupportOpenWoundPlayerTwo
 #mods
 #skillEnd
 
@@ -1276,6 +1499,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportPlannedFusePlayer
+#set SupportPlannedFusePlayer
+#mods
+#skillEnd
+
 #skill SupportQuillburstPlayer
 #set SupportQuillburstPlayer
 statMap = {
@@ -1295,6 +1523,11 @@ statMap = {
 	},
 },
 #mods thorns area
+#skillEnd
+
+#skill SupportRageFountainPlayer
+#set SupportRageFountainPlayer
+#mods
 #skillEnd
 
 #skill SupportRagePlayer
@@ -1339,6 +1572,11 @@ statMap = {
 
 #skill SupportRagingCryPlayer
 #set SupportRagingCryPlayer
+#mods
+#skillEnd
+
+#skill SupportRallyPlayer
+#set SupportRallyPlayer
 #mods
 #skillEnd
 
@@ -1488,8 +1726,24 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportSeeRedPlayer
+#set SupportSeeRedPlayer
+#mods
+#skillEnd
+
 #skill SupportSelflessRemnantsPlayer
 #set SupportSelflessRemnantsPlayer
+#mods
+#skillEnd
+
+#skill SupportSevirasWrathPlayer
+#set SupportSevirasWrathPlayer
+#mods
+#skillEnd
+
+#skill TriggeredSevirasWrathBeamPlayer
+#set TriggeredSevirasWrathBeamPlayer
+#flags attack area
 #mods
 #skillEnd
 
@@ -1603,6 +1857,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportStunforgedPlayer
+#set SupportStunforgedPlayer
+#mods
+#skillEnd
+
 #skill SupportStunPlayer
 #set SupportStunPlayer
 statMap = {
@@ -1692,6 +1951,11 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportTremorsPlayer
+#set SupportTremorsPlayer
+#mods
+#skillEnd
+
 #skill SupportUhtredAuguryPlayer
 #set SupportUhtredAuguryPlayer
 statMap = {
@@ -1722,9 +1986,24 @@ statMap = {
 #mods
 #skillEnd
 
+#skill SupportUnabatingPlayer
+#set SupportUnabatingPlayer
+#mods
+#skillEnd
+
 #skill SupportUnderminePlayer
 legacy = true
 #set SupportUnderminePlayer
+#mods
+#skillEnd
+
+#skill SupportUnyieldingPlayer
+#set SupportUnyieldingPlayer
+#mods
+#skillEnd
+
+#skill SupportUnsteadyTempoPlayer
+#set SupportUnsteadyTempoPlayer
 #mods
 #skillEnd
 
@@ -1842,6 +2121,11 @@ statMap = {
 		mod("Damage", "MORE", nil, 0, 0, { type = "SkillType", skillTypeList = { SkillType.Warcry, SkillType.Area } })
 	},
 },
+#mods
+#skillEnd
+
+#skill UnbreakableSupportPlayer
+#set UnbreakableSupportPlayer
 #mods
 #skillEnd
 end
