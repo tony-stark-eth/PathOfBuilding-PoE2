@@ -123,44 +123,55 @@ for _, name in ipairs(itemTypes) do
 	for line in io.lines("Uniques/"..name..".lua") do
 		local specName, specVal = line:match("^([%a ]+): (.+)$")
 		if line:match("]],") then -- start new unique
-			assert(base, "Missing base type while exporting "..name..".lua")
-			if uniqueReqLevel > baseReqLevel then
-				table.insert(lines, "Requires Level "..uniqueReqLevel)
-			end
-			local baseImplicitLines = { }
-			local finalImplicitLines = { }
-			if includeBaseImplicits and base.implicit then
-				local implicitIndex = 0
-				for baseLine in base.implicit:gmatch("[^\n]+") do
-					implicitIndex = implicitIndex + 1
-					local modTypes = base.implicitModTypes and base.implicitModTypes[implicitIndex] or { }
-					local prefix = useCatalystTags and getCatalystTagPrefix(modTypes) or ""
-					for _, implicitLine in ipairs(variantBaseImplicitLines[stripLineTags(baseLine)] or { prefix..baseLine }) do
-						if isGrantedSkillLine(implicitLine) then
-							table.insert(finalImplicitLines, implicitLine)
-						else
-							table.insert(baseImplicitLines, implicitLine)
+			if not base then
+				-- The base type is not in the game files (renamed or removed): leave the unique out instead of stopping the export
+				local uniqueName = "?"
+				for _, headerLine in ipairs(lines) do
+					if not headerLine:match("%[%[") and not headerLine:match("%]%]") and not headerLine:match("^%-%-") then
+						uniqueName = headerLine
+						break
+					end
+				end
+				ConPrintf("Unique left out of %s.lua, base type unknown: %s", name, uniqueName)
+			else
+				if uniqueReqLevel > baseReqLevel then
+					table.insert(lines, "Requires Level "..uniqueReqLevel)
+				end
+				local baseImplicitLines = { }
+				local finalImplicitLines = { }
+				if includeBaseImplicits and base.implicit then
+					local implicitIndex = 0
+					for baseLine in base.implicit:gmatch("[^\n]+") do
+						implicitIndex = implicitIndex + 1
+						local modTypes = base.implicitModTypes and base.implicitModTypes[implicitIndex] or { }
+						local prefix = useCatalystTags and getCatalystTagPrefix(modTypes) or ""
+						for _, implicitLine in ipairs(variantBaseImplicitLines[stripLineTags(baseLine)] or { prefix..baseLine }) do
+							if isGrantedSkillLine(implicitLine) then
+								table.insert(finalImplicitLines, implicitLine)
+							else
+								table.insert(baseImplicitLines, implicitLine)
+							end
 						end
 					end
 				end
-			end
-			for _, implicitList in ipairs({ grantedSkillLines, baseImplicitLines, implicitLines }) do
-				for _, implicitLine in ipairs(implicitList) do
-					table.insert(finalImplicitLines, implicitLine)
+				for _, implicitList in ipairs({ grantedSkillLines, baseImplicitLines, implicitLines }) do
+					for _, implicitLine in ipairs(implicitList) do
+						table.insert(finalImplicitLines, implicitLine)
+					end
 				end
-			end
-			if finalImplicitLines[1] then
-				table.insert(lines, "Implicits: "..#finalImplicitLines)
-				for _, implicitLine in ipairs(finalImplicitLines) do
-					table.insert(lines, implicitLine)
+				if finalImplicitLines[1] then
+					table.insert(lines, "Implicits: "..#finalImplicitLines)
+					for _, implicitLine in ipairs(finalImplicitLines) do
+						table.insert(lines, implicitLine)
+					end
 				end
-			end
-			appendMods(lines, statOrder)
-			for _, line in ipairs(postModLines) do
+				appendMods(lines, statOrder)
+				for _, line in ipairs(postModLines) do
+					table.insert(lines, line)
+				end
 				table.insert(lines, line)
+				writeLines(out, lines)
 			end
-			table.insert(lines, line)
-			writeLines(out, lines)
 			lines = { }
 			implicitLines = { }
 			grantedSkillLines = { }
